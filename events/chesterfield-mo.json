@@ -1,11 +1,11 @@
 {
  "schema": "lantern-events/v1",
  "region": "chesterfield-mo",
- "generated_at": "2026-11-20T18:21:46Z",
+ "generated_at": "2026-11-23T18:21:54Z",
  "events": [
   {
    "name": "2026 Salvation Army Toy Drive at Swing-A-Round Fun Town",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "Swing-A-Round Fun Town",
    "town": "Fenton",
    "url": "https://saintlouis.kidsoutandabout.com/content/2026-salvation-army-toy-drive-swing-round-fun-town",
@@ -13,53 +13,17 @@
    "extraction": "heuristic"
   },
   {
-   "name": "The 25th Annual Putnam County Spelling Bee",
-   "date": "2026-11-20",
-   "venue": "The Emerson Black Box Theater",
-   "town": "Saint Charles",
-   "url": "https://saintlouis.kidsoutandabout.com/content/25th-annual-putnam-county-spelling-bee-11",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Craft Fair at SCC Light the Tree!",
-   "date": "2026-11-20",
-   "venue": "St. Charles Community College",
-   "town": "Cottleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/craft-fair-scc-light-tree",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "District 5 Coffee Chat",
-   "date": "2026-11-20",
-   "venue": "Latté Lounge",
-   "town": "Florissant",
-   "url": "https://saintlouis.kidsoutandabout.com/content/district-5-coffee-chat-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Exploring the Moon in the Age of Artemis (A Free, Hybrid Lecture)",
-   "date": "2026-11-20",
+   "name": "Carol Kerber",
+   "date": "2026-11-22",
    "venue": "",
-   "town": "East Hampton",
-   "url": "https://saintlouis.kidsoutandabout.com/content/exploring-moon-age-artemis-free-hybrid-lecture",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Family Night Out Bingo Series",
-   "date": "2026-11-20",
-   "venue": "James J. Eagan Center",
-   "town": "Florissant",
-   "url": "https://saintlouis.kidsoutandabout.com/content/family-night-out-bingo-series",
-   "source": "Kids Out and About STL",
+   "town": "",
+   "url": "https://stlouismom.com/author/carolkerber/",
+   "source": "STL Mom",
    "extraction": "heuristic"
   },
   {
    "name": "FREE fall and holiday mini photo sessions with Shoott! - St. Louis",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "Shoott",
    "town": "New York",
    "url": "https://saintlouis.kidsoutandabout.com/content/free-fall-and-holiday-mini-photo-sessions-shoott-st-louis",
@@ -68,7 +32,7 @@
   },
   {
    "name": "Friendsgiving at Eckert's Belleville",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "",
    "town": "Belleville",
    "url": "https://saintlouis.kidsoutandabout.com/content/friendsgiving-eckerts-belleville",
@@ -77,7 +41,7 @@
   },
   {
    "name": "Friendsgiving Weekend at YMCA Trout Lodge",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "Trout Lodge",
    "town": "Potosi",
    "url": "https://saintlouis.kidsoutandabout.com/content/friendsgiving-weekend-ymca-trout-lodge",
@@ -86,7 +50,7 @@
   },
   {
    "name": "Garden Glow at Missouri Botanical Garden",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "Missouri Botanical Garden",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/garden-glow-missouri-botanical-garden-1",
@@ -95,7 +59,7 @@
   },
   {
    "name": "Give a Year of Fun at Our Lowest Price of the Year",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "",
    "town": "Grand Prairie",
    "url": "https://saintlouis.kidsoutandabout.com/content/give-year-fun-our-lowest-price-year",
@@ -104,7 +68,7 @@
   },
   {
    "name": "Holiday Flower and Train Show",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "Missouri Botanical Garden",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/holiday-flower-and-train-show-1",
@@ -113,7 +77,7 @@
   },
   {
    "name": "Jurassic Quest- St. Charles",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "St. Charles Convention Center",
    "town": "Saint Charles",
    "url": "https://saintlouis.kidsoutandabout.com/content/jurassic-quest-st-charles-0",
@@ -121,26 +85,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Kawaii Pajama Skate",
-   "date": "2026-11-20",
-   "venue": "Skate City Belleville",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/kawaii-pajama-skate",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Lap Time",
-   "date": "2026-11-20",
-   "venue": "",
-   "town": "Saint Ann",
-   "url": "https://saintlouis.kidsoutandabout.com/content/lap-time",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Lebanon's Winter Wonderland",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "",
    "town": "Lebanon",
    "url": "https://saintlouis.kidsoutandabout.com/content/lebanons-winter-wonderland-0",
@@ -148,53 +94,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Little Red Hen Play Dates",
-   "date": "2026-11-20",
-   "venue": "The Waldorf School of St. Louis",
-   "town": "Webster Groves",
-   "url": "https://saintlouis.kidsoutandabout.com/content/little-red-hen-play-dates",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Gym - Come play at Miss Kelly's Gym!",
-   "date": "2026-11-20",
-   "venue": "",
-   "town": "Miss Kelly's Gym - Creve Coeur and Cottl",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-gym-come-play-miss-kellys-gym",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Enchanted Playroom",
-   "date": "2026-11-20",
-   "venue": "Enchanted Playroom",
-   "town": "O'Fallon",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-enchanted-playroom",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Your Village",
-   "date": "2026-11-20",
-   "venue": "Your Village STL: Jennifer Tietjen",
-   "town": "Chesterfield",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-your-village",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Parents Night Out: Cat In The Hat",
-   "date": "2026-11-20",
-   "venue": "Kids Club St. Louis",
-   "town": "St. Peters",
-   "url": "https://saintlouis.kidsoutandabout.com/content/parents-night-out-cat-hat",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "THE POLAR EXPRESS™ Train Ride at Union Station",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "St. Louis Union Station",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/polar-express%E2%84%A2-train-ride-union-station-1",
@@ -203,7 +104,7 @@
   },
   {
    "name": "Santa’s Magical Kingdom",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "Jellystone Park™ St. Louis Eureka",
    "town": "Eureka",
    "url": "https://saintlouis.kidsoutandabout.com/content/santa%E2%80%99s-magical-kingdom",
@@ -212,7 +113,7 @@
   },
   {
    "name": "Santa's Workshop at West County Center",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "West County Center",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/santas-workshop-west-county-center",
@@ -220,35 +121,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Storytelling: November",
-   "date": "2026-11-20",
-   "venue": "Missouri History Museum",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/storytelling-november",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Thanksgiving Craft",
-   "date": "2026-11-20",
-   "venue": "Edwardsville Children's Museum",
-   "town": "Edwardsville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/thanksgiving-craft-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Wee Weekend",
-   "date": "2026-11-20",
-   "venue": "",
-   "town": "Saint Louis Art Museum",
-   "url": "https://saintlouis.kidsoutandabout.com/content/wee-weekend-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Weirdly Wonderful Holidays at City Museum",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/weirdly-wonderful-holidays-city-museum-0",
@@ -257,10 +131,55 @@
   },
   {
    "name": "WonderLight's Christmas in St. Louis",
-   "date": "2026-11-20",
+   "date": "2026-11-22",
    "venue": "",
    "town": "Illinois",
    "url": "https://saintlouis.kidsoutandabout.com/content/wonderlights-christmas-st-louis-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Open Play at Enchanted Playroom",
+   "date": "2026-11-23",
+   "venue": "Enchanted Playroom",
+   "town": "O'Fallon",
+   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-enchanted-playroom",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Open Play at Your Village",
+   "date": "2026-11-23",
+   "venue": "Your Village STL: Jennifer Tietjen",
+   "town": "Chesterfield",
+   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-your-village",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Storytelling: November",
+   "date": "2026-11-24",
+   "venue": "Missouri History Museum",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/storytelling-november",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Open Gym - Come play at Miss Kelly's Gym!",
+   "date": "2026-11-25",
+   "venue": "",
+   "town": "Miss Kelly's Gym - Creve Coeur and Cottl",
+   "url": "https://saintlouis.kidsoutandabout.com/content/open-gym-come-play-miss-kellys-gym",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Lap Time",
+   "date": "2026-12-04",
+   "venue": "",
+   "town": "Saint Ann",
+   "url": "https://saintlouis.kidsoutandabout.com/content/lap-time",
    "source": "Kids Out and About STL",
    "extraction": "heuristic"
   }

@@ -1,11 +1,20 @@
 {
  "schema": "lantern-events/v1",
  "region": "chesterfield-mo",
- "generated_at": "2026-11-23T18:21:54Z",
+ "generated_at": "2026-11-27T18:23:12Z",
  "events": [
   {
+   "name": "2026 Holiday Parade of Lights",
+   "date": "2026-11-27",
+   "venue": "Downtown Washington Inc.",
+   "town": "Washington",
+   "url": "https://saintlouis.kidsoutandabout.com/content/2026-holiday-parade-lights",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "2026 Salvation Army Toy Drive at Swing-A-Round Fun Town",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "Swing-A-Round Fun Town",
    "town": "Fenton",
    "url": "https://saintlouis.kidsoutandabout.com/content/2026-salvation-army-toy-drive-swing-round-fun-town",
@@ -13,17 +22,80 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Carol Kerber",
-   "date": "2026-11-22",
+   "name": "2026 Thanksgiving Weekend at YMCA Trout Lodge",
+   "date": "2026-11-27",
+   "venue": "Trout Lodge",
+   "town": "Potosi",
+   "url": "https://saintlouis.kidsoutandabout.com/content/2026-thanksgiving-weekend-ymca-trout-lodge",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "314 Training Academy Black Friday Camp",
+   "date": "2026-11-27",
    "venue": "",
-   "town": "",
-   "url": "https://stlouismom.com/author/carolkerber/",
-   "source": "STL Mom",
+   "town": "Brentwood",
+   "url": "https://saintlouis.kidsoutandabout.com/content/314-training-academy-black-friday-camp",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Belleville Chirstkindlmarkt",
+   "date": "2026-11-27",
+   "venue": "Public Square",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/belleville-chirstkindlmarkt-2",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Belleville Christkindlmarkt",
+   "date": "2026-11-27",
+   "venue": "Belleville Parks and Recreation",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/belleville-christkindlmarkt-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Belleville Santa Parade",
+   "date": "2026-11-27",
+   "venue": "Belleville Parks and Recreation",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/belleville-santa-parade-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Celebration of Lights in O'Fallon",
+   "date": "2026-11-27",
+   "venue": "Fort Zumwalt Park",
+   "town": "O'Fallon",
+   "url": "https://saintlouis.kidsoutandabout.com/content/celebration-lights-ofallon-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Enchanted Fairy Gardens",
+   "date": "2026-11-27",
+   "venue": "Sophia M. Sachs Butterfly House",
+   "town": "Chesterfield",
+   "url": "https://saintlouis.kidsoutandabout.com/content/enchanted-fairy-gardens-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Feztival of Trees 2026",
+   "date": "2026-11-27",
+   "venue": "Moolah Shrine Center",
+   "town": "Saint Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/feztival-trees-2026",
+   "source": "Kids Out and About STL",
    "extraction": "heuristic"
   },
   {
    "name": "FREE fall and holiday mini photo sessions with Shoott! - St. Louis",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "Shoott",
    "town": "New York",
    "url": "https://saintlouis.kidsoutandabout.com/content/free-fall-and-holiday-mini-photo-sessions-shoott-st-louis",
@@ -31,26 +103,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Friendsgiving at Eckert's Belleville",
-   "date": "2026-11-22",
-   "venue": "",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/friendsgiving-eckerts-belleville",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Friendsgiving Weekend at YMCA Trout Lodge",
-   "date": "2026-11-22",
-   "venue": "Trout Lodge",
-   "town": "Potosi",
-   "url": "https://saintlouis.kidsoutandabout.com/content/friendsgiving-weekend-ymca-trout-lodge",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Garden Glow at Missouri Botanical Garden",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "Missouri Botanical Garden",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/garden-glow-missouri-botanical-garden-1",
@@ -58,8 +112,17 @@
    "extraction": "heuristic"
   },
   {
+   "name": "Gingerbread House Decorating • Ages 2-teen with Caregiver",
+   "date": "2026-11-27",
+   "venue": "Taste Buds Kitchen - St. Louis - O'Fallon",
+   "town": "O'Fallon",
+   "url": "https://saintlouis.kidsoutandabout.com/content/gingerbread-house-decorating-%E2%80%A2-ages-2-teen-caregiver",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "Give a Year of Fun at Our Lowest Price of the Year",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "",
    "town": "Grand Prairie",
    "url": "https://saintlouis.kidsoutandabout.com/content/give-year-fun-our-lowest-price-year",
@@ -67,8 +130,26 @@
    "extraction": "heuristic"
   },
   {
+   "name": "Glow City at City Museum",
+   "date": "2026-11-27",
+   "venue": "",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/glow-city-city-museum",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Highland Chamber of Commerce Lighted Christmas Parade",
+   "date": "2026-11-27",
+   "venue": "",
+   "town": "Highland",
+   "url": "https://saintlouis.kidsoutandabout.com/content/highland-chamber-commerce-lighted-christmas-parade",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "Holiday Flower and Train Show",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "Missouri Botanical Garden",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/holiday-flower-and-train-show-1",
@@ -76,17 +157,26 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Jurassic Quest- St. Charles",
-   "date": "2026-11-22",
-   "venue": "St. Charles Convention Center",
-   "town": "Saint Charles",
-   "url": "https://saintlouis.kidsoutandabout.com/content/jurassic-quest-st-charles-0",
+   "name": "Holiday Night Lights Drive-Thru",
+   "date": "2026-11-27",
+   "venue": "Rotary Park",
+   "town": "Foristell",
+   "url": "https://saintlouis.kidsoutandabout.com/content/holiday-night-lights-drive-thru-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Karaoke with the Clauses",
+   "date": "2026-11-27",
+   "venue": "",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/karaoke-clauses",
    "source": "Kids Out and About STL",
    "extraction": "heuristic"
   },
   {
    "name": "Lebanon's Winter Wonderland",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "",
    "town": "Lebanon",
    "url": "https://saintlouis.kidsoutandabout.com/content/lebanons-winter-wonderland-0",
@@ -94,8 +184,35 @@
    "extraction": "heuristic"
   },
   {
+   "name": "Millstadt Lighted Parade",
+   "date": "2026-11-27",
+   "venue": "",
+   "town": "Millstadt",
+   "url": "https://saintlouis.kidsoutandabout.com/content/millstadt-lighted-parade-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Open Play at Enchanted Playroom",
+   "date": "2026-11-27",
+   "venue": "Enchanted Playroom",
+   "town": "O'Fallon",
+   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-enchanted-playroom",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Pancakes With Santa",
+   "date": "2026-11-27",
+   "venue": "St. Louis Union Station",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/pancakes-santa-9",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "THE POLAR EXPRESS™ Train Ride at Union Station",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "St. Louis Union Station",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/polar-express%E2%84%A2-train-ride-union-station-1",
@@ -103,8 +220,26 @@
    "extraction": "heuristic"
   },
   {
+   "name": "Santa Claus Parade",
+   "date": "2026-11-27",
+   "venue": "",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/santa-claus-parade",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Santa's House in Belleville",
+   "date": "2026-11-27",
+   "venue": "Public Square",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/santas-house-belleville-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "Santa’s Magical Kingdom",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "Jellystone Park™ St. Louis Eureka",
    "town": "Eureka",
    "url": "https://saintlouis.kidsoutandabout.com/content/santa%E2%80%99s-magical-kingdom",
@@ -113,7 +248,7 @@
   },
   {
    "name": "Santa's Workshop at West County Center",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "West County Center",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/santas-workshop-west-county-center",
@@ -121,8 +256,71 @@
    "extraction": "heuristic"
   },
   {
+   "name": "School Day Closing Camp",
+   "date": "2026-11-27",
+   "venue": "Olympia Gymnastics & Ninja City - Manchester",
+   "town": "Manchester",
+   "url": "https://saintlouis.kidsoutandabout.com/content/school-day-closing-camp",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "School Day Out Camp",
+   "date": "2026-11-27",
+   "venue": "Team Central Gymnastics Academy",
+   "town": "Maryland Heights",
+   "url": "https://saintlouis.kidsoutandabout.com/content/school-day-out-camp-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Scuba Claus",
+   "date": "2026-11-27",
+   "venue": "St. Louis Aquarium at Union Station",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/scuba-claus-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "SNOWMAN LANE Drive Thru",
+   "date": "2026-11-27",
+   "venue": "Snowman Lane",
+   "town": "Farmington",
+   "url": "https://saintlouis.kidsoutandabout.com/content/snowman-lane-drive-thru-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "St. Charles Christmas Traditions®",
+   "date": "2026-11-27",
+   "venue": "",
+   "town": "St. Charles",
+   "url": "https://saintlouis.kidsoutandabout.com/content/st-charles-christmas-traditions%C2%AE-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Thanksgiving Family Swim",
+   "date": "2026-11-27",
+   "venue": "Bridgeton Recreation Center",
+   "town": "Bridgeton",
+   "url": "https://saintlouis.kidsoutandabout.com/content/thanksgiving-family-swim",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Ultimate Ninjas Thanksgiving Break Camp",
+   "date": "2026-11-27",
+   "venue": "Ultimate Ninjas Chesterfield",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/ultimate-ninjas-thanksgiving-break-camp",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "Weirdly Wonderful Holidays at City Museum",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "",
    "town": "St. Louis",
    "url": "https://saintlouis.kidsoutandabout.com/content/weirdly-wonderful-holidays-city-museum-0",
@@ -130,56 +328,29 @@
    "extraction": "heuristic"
   },
   {
+   "name": "Wild Lights presented by Commerce Bank",
+   "date": "2026-11-27",
+   "venue": "Saint Louis Zoo",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/wild-lights-presented-commerce-bank-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Winterfest at Kiener Plaza",
+   "date": "2026-11-27",
+   "venue": "Gateway Arch National Park",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/winterfest-kiener-plaza-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "WonderLight's Christmas in St. Louis",
-   "date": "2026-11-22",
+   "date": "2026-11-27",
    "venue": "",
    "town": "Illinois",
    "url": "https://saintlouis.kidsoutandabout.com/content/wonderlights-christmas-st-louis-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Enchanted Playroom",
-   "date": "2026-11-23",
-   "venue": "Enchanted Playroom",
-   "town": "O'Fallon",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-enchanted-playroom",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Your Village",
-   "date": "2026-11-23",
-   "venue": "Your Village STL: Jennifer Tietjen",
-   "town": "Chesterfield",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-your-village",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Storytelling: November",
-   "date": "2026-11-24",
-   "venue": "Missouri History Museum",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/storytelling-november",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Gym - Come play at Miss Kelly's Gym!",
-   "date": "2026-11-25",
-   "venue": "",
-   "town": "Miss Kelly's Gym - Creve Coeur and Cottl",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-gym-come-play-miss-kellys-gym",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Lap Time",
-   "date": "2026-12-04",
-   "venue": "",
-   "town": "Saint Ann",
-   "url": "https://saintlouis.kidsoutandabout.com/content/lap-time",
    "source": "Kids Out and About STL",
    "extraction": "heuristic"
   }

@@ -1,11 +1,11 @@
 {
  "schema": "lantern-events/v1",
  "region": "katy-tx",
- "generated_at": "2026-11-27T18:23:12Z",
+ "generated_at": "2026-11-30T18:24:00Z",
  "events": [
   {
    "name": "A Berry Merry Christmas at Dewberry Farm",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Dewberry Farm",
    "town": "Brookshire",
    "url": "https://houston.kidsoutandabout.com/content/berry-merry-christmas-dewberry-farm-1",
@@ -14,7 +14,7 @@
   },
   {
    "name": "A Christmas Carol- Alley Theatre",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Alley Theatre",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/christmas-carol-alley-theatre-1",
@@ -23,7 +23,7 @@
   },
   {
    "name": "A Motown Christmas (A Musical Revue)",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "The Ensemble Theatre",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/motown-christmas-musical-revue",
@@ -31,17 +31,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "The Christmas Train",
-   "date": "2026-11-27",
-   "venue": "Victory Camp",
-   "town": "Alvin",
-   "url": "https://houston.kidsoutandabout.com/content/christmas-train-0",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Christmas Tree Farm at Double Creek Farm",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Double Creek Christmas Tree Farm",
    "town": "Livingston",
    "url": "https://houston.kidsoutandabout.com/content/christmas-tree-farm-double-creek-farm",
@@ -50,7 +41,7 @@
   },
   {
    "name": "The Christmas Village",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "The Christmas Village",
    "town": "Huntsville",
    "url": "https://houston.kidsoutandabout.com/content/christmas-village-9",
@@ -58,17 +49,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Coffee Cake Book Club",
-   "date": "2026-11-27",
-   "venue": "",
-   "town": "",
-   "url": "https://houstonfamilymagazine.com/events/coffee-cake-book-club-18/",
-   "source": "Houston Family Magazine",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Festival of Lights at Woodlands Church",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Woodlands Church",
    "town": "The Woodlands",
    "url": "https://houston.kidsoutandabout.com/content/festival-lights-woodlands-church-0",
@@ -76,26 +58,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "FREE Black Fri-YAY Community Event at Romp n' Roll Cypress",
-   "date": "2026-11-27",
-   "venue": "Romp n' Roll Cypress",
-   "town": "Cypress",
-   "url": "https://houston.kidsoutandabout.com/content/free-black-fri-yay-community-event-romp-n-roll-cypress",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "FREE Black Fri-YAY Community Event at Romp n' Roll Katy",
-   "date": "2026-11-27",
-   "venue": "Romp n' Roll Katy",
-   "town": "Katy",
-   "url": "https://houston.kidsoutandabout.com/content/free-black-fri-yay-community-event-romp-n-roll-katy",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
    "name": "FREE fall and holiday mini photo sessions with Shoott! - Greater Houston",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Shoott",
    "town": "New York",
    "url": "https://houston.kidsoutandabout.com/content/free-fall-and-holiday-mini-photo-sessions-shoott-greater-houston",
@@ -103,17 +67,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Free Walking Tour Houston",
-   "date": "2026-11-27",
-   "venue": "",
-   "town": "",
-   "url": "https://houstonfamilymagazine.com/events/free-walking-tour-houston-4/",
-   "source": "Houston Family Magazine",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Galaxy Lights- Space Center Houston",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Space Center Houston",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/galaxy-lights-space-center-houston-0",
@@ -122,7 +77,7 @@
   },
   {
    "name": "General Registration period for 2027 International Math Contest - deadline 12/14",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Russian School of Mathematics - RSM Sugar Land",
    "town": "Sugar Land",
    "url": "https://houston.kidsoutandabout.com/content/general-registration-period-2027-international-math-contest-deadline-1214",
@@ -131,7 +86,7 @@
   },
   {
    "name": "Give a Year of Fun at Our Lowest Price of the Year",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "",
    "town": "Grand Prairie",
    "url": "https://houston.kidsoutandabout.com/content/give-year-fun-our-lowest-price-year",
@@ -140,7 +95,7 @@
   },
   {
    "name": "Great Gobbler Fest",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Children's Museum Houston",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/great-gobbler-fest-0",
@@ -149,7 +104,7 @@
   },
   {
    "name": "Grinch's Lair Christmas Event",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Texas Jailhouse (Tours & Events)",
    "town": "Texas 75801",
    "url": "https://houston.kidsoutandabout.com/content/grinchs-lair-christmas-event-1",
@@ -158,7 +113,7 @@
   },
   {
    "name": "Holiday in the Gardens",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Moody Gardens Hotel and Convention Center",
    "town": "Galveston",
    "url": "https://houston.kidsoutandabout.com/content/holiday-gardens-0",
@@ -167,7 +122,7 @@
   },
   {
    "name": "Holiday Train & Holiday Carousel",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Hermann Park Railroad",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/holiday-train-holiday-carousel",
@@ -175,53 +130,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Homeschool Academy: Brick to Screen – Robotics & Filmmaking Lab",
-   "date": "2026-11-27",
-   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
-   "town": "#603",
-   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-brick-screen-%E2%80%93-robotics-filmmaking-lab",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Homeschool Academy: Cosplay, Prop Design & Makeup FX",
-   "date": "2026-11-27",
-   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
-   "town": "#603",
-   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-cosplay-prop-design-makeup-fx",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Homeschool Academy: Stop Motion Animation",
-   "date": "2026-11-27",
-   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
-   "town": "#603",
-   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-stop-motion-animation",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Homeschool Academy Video Editing Course",
-   "date": "2026-11-27",
-   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
-   "town": "#603 Houston",
-   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-video-editing-course",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Homeschool Academy Youth Filmmaking",
-   "date": "2026-11-27",
-   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
-   "town": "#603 Houston",
-   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-youth-filmmaking",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
    "name": "The Ice Rink at The Woodlands Town Center",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "",
    "town": "The Woodlands",
    "url": "https://houston.kidsoutandabout.com/content/ice-rink-woodlands-town-center-3",
@@ -229,17 +139,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "I’m With the Banned Book Club",
-   "date": "2026-11-27",
-   "venue": "",
-   "town": "",
-   "url": "https://houstonfamilymagazine.com/events/111563/",
-   "source": "Houston Family Magazine",
-   "extraction": "heuristic"
-  },
-  {
    "name": "The Light Park- Katy",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Typhoon Texas Waterpark Houston",
    "town": "Katy",
    "url": "https://houston.kidsoutandabout.com/content/light-park-katy-0",
@@ -248,7 +149,7 @@
   },
   {
    "name": "The Light Park- Spring",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "",
    "town": "Spring",
    "url": "https://houston.kidsoutandabout.com/content/light-park-spring-0",
@@ -257,7 +158,7 @@
   },
   {
    "name": "Lights On Windmill Lane - 90,000 Synchronized Christmas Lights",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "",
    "town": "Lights on Windmill Lane",
    "url": "https://houston.kidsoutandabout.com/content/lights-windmill-lane-90000-synchronized-christmas-lights",
@@ -265,17 +166,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Made In Texas",
-   "date": "2026-11-27",
-   "venue": "",
-   "town": "",
-   "url": "https://houstonfamilymagazine.com/events/made-in-texas/",
-   "source": "Houston Family Magazine",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Marquis Winter Lodge",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Marriott Marquis Houston",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/marquis-winter-lodge",
@@ -283,17 +175,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "The Moonwalkers: A Journey with Tom Hanks",
-   "date": "2026-11-27",
-   "venue": "",
-   "town": "",
-   "url": "https://houstonfamilymagazine.com/events/the-moonwalkers-a-journey-with-tom-hanks-4/",
-   "source": "Houston Family Magazine",
-   "extraction": "heuristic"
-  },
-  {
    "name": "The Nutcracker- Houston Ballet",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Brown Theater",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/nutcracker-houston-ballet",
@@ -302,7 +185,7 @@
   },
   {
    "name": "Photos with Santa- First Colony Mall",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "",
    "town": "Sugar Land",
    "url": "https://houston.kidsoutandabout.com/content/photos-santa-first-colony-mall-0",
@@ -311,7 +194,7 @@
   },
   {
    "name": "THE POLAR EXPRESS™ Train Ride at Galveston Railroad Museum",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Galveston Railroad Museum",
    "town": "Galveston",
    "url": "https://houston.kidsoutandabout.com/content/polar-express%E2%84%A2-train-ride-galveston-railroad-museum",
@@ -320,7 +203,7 @@
   },
   {
    "name": "Radiant Nature- See the Garden Glow",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "",
    "town": "Houston",
    "url": "https://houston.kidsoutandabout.com/content/radiant-nature-see-garden-glow-0",
@@ -329,7 +212,7 @@
   },
   {
    "name": "Santa's Wonderland",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Santa's Wonderland",
    "town": "College Station",
    "url": "https://houston.kidsoutandabout.com/content/santas-wonderland-3",
@@ -337,35 +220,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Second Saturday Bird Survey",
-   "date": "2026-11-27",
-   "venue": "",
-   "town": "",
-   "url": "https://houstonfamilymagazine.com/events/second-saturday-bird-survey-20/",
-   "source": "Houston Family Magazine",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Storytime on The Terrace",
-   "date": "2026-11-27",
-   "venue": "Montrose Collective",
-   "town": "Houston",
-   "url": "https://houston.kidsoutandabout.com/content/storytime-terrace-1",
-   "source": "Kids Out and About Houston",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "StoryTime with Ms. Maria",
-   "date": "2026-11-27",
-   "venue": "",
-   "town": "",
-   "url": "https://houstonfamilymagazine.com/events/storytime-with-ms-maria-10/",
-   "source": "Houston Family Magazine",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Texas America250 Reading Challenge",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Texas State Library and Archives Commission",
    "town": "Texas 78701",
    "url": "https://houston.kidsoutandabout.com/content/texas-america250-reading-challenge",
@@ -374,7 +230,7 @@
   },
   {
    "name": "Texas Renaissance Festival",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Texas Renaissance Festival",
    "town": "Todd Mission",
    "url": "https://houston.kidsoutandabout.com/content/texas-renaissance-festival-4",
@@ -383,7 +239,7 @@
   },
   {
    "name": "Texas State Railroad -THE POLAR EXPRESS™",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "venue": "Texas State Railroad",
    "town": "Rusk",
    "url": "https://houston.kidsoutandabout.com/content/texas-state-railroad-polar-express%E2%84%A2-1",
@@ -391,16 +247,70 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Things to Do in Houston this Weekend of November 27 – 29: Houston Ballet’s The N",
-   "date": "2026-11-27",
+   "name": "Coffee Cake Book Club",
+   "date": "2026-11-30",
    "venue": "",
    "town": "",
-   "url": "https://www.houstononthecheap.com/top-events-in-houston-november-27-november-29-2026/",
+   "url": "https://houstonfamilymagazine.com/events/coffee-cake-book-club-18/",
+   "source": "Houston Family Magazine",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Houston Highlights (Nov. 30 – Dec. 3) – Disney Worlds Collide Concert Tour, Holl",
+   "date": "2026-11-30",
+   "venue": "",
+   "town": "",
+   "url": "https://www.houstononthecheap.com/houston-picks-november-30-december-3-2026/",
    "source": "Houston on the Cheap"
   },
   {
+   "name": "I’m With the Banned Book Club",
+   "date": "2026-11-30",
+   "venue": "",
+   "town": "",
+   "url": "https://houstonfamilymagazine.com/events/111563/",
+   "source": "Houston Family Magazine",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Made In Texas",
+   "date": "2026-11-30",
+   "venue": "",
+   "town": "",
+   "url": "https://houstonfamilymagazine.com/events/made-in-texas/",
+   "source": "Houston Family Magazine",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "The Moonwalkers: A Journey with Tom Hanks",
+   "date": "2026-11-30",
+   "venue": "",
+   "town": "",
+   "url": "https://houstonfamilymagazine.com/events/the-moonwalkers-a-journey-with-tom-hanks-4/",
+   "source": "Houston Family Magazine",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Second Saturday Bird Survey",
+   "date": "2026-11-30",
+   "venue": "",
+   "town": "",
+   "url": "https://houstonfamilymagazine.com/events/second-saturday-bird-survey-20/",
+   "source": "Houston Family Magazine",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "StoryTime with Ms. Maria",
+   "date": "2026-11-30",
+   "venue": "",
+   "town": "",
+   "url": "https://houstonfamilymagazine.com/events/storytime-with-ms-maria-10/",
+   "source": "Houston Family Magazine",
+   "extraction": "heuristic"
+  },
+  {
    "name": "Trail mix",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "venue": "",
    "town": "",
    "url": "https://houstonfamilymagazine.com/events/trail-mix-28/",
@@ -409,7 +319,7 @@
   },
   {
    "name": "Undercurrents",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "venue": "",
    "town": "",
    "url": "https://houstonfamilymagazine.com/events/undercurrents/",
@@ -418,60 +328,12 @@
   },
   {
    "name": "View Details",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "venue": "",
    "town": "",
    "url": "https://houstonfamilymagazine.com/events/second-saturday-bird-survey-20/",
    "source": "Houston Family Magazine",
    "extraction": "heuristic"
-  },
-  {
-   "name": "Yuri & Lucero in Concert at Smart Financial Centre",
-   "date": "2026-11-27",
-   "venue": "Smart Financial Centre at Sugar Land",
-   "town": "Sugar Land",
-   "url": "https://365thingsinhouston.com/calendar/yuri-lucero-in-concert-at-smart-financial-centre/",
-   "source": "365 Things in Houston"
-  },
-  {
-   "name": "After The Bell: Wrestling After Party at Social Beer Garden HTX",
-   "date": "2026-11-28",
-   "venue": "Social Beer Garden HTX",
-   "town": "Houston",
-   "url": "https://365thingsinhouston.com/calendar/after-the-bell-wrestling-after-party-at-social-beer-garden-htx/",
-   "source": "365 Things in Houston"
-  },
-  {
-   "name": "The Complete Walking Tour of Houston: History, Architecture & Street Art in Down",
-   "date": "2026-11-28",
-   "venue": "Lyric Market",
-   "town": "Houston",
-   "url": "https://365thingsinhouston.com/calendar/the-complete-walking-tour-of-houston-history-architecture-street-art-in-downtown-2026-50/",
-   "source": "365 Things in Houston"
-  },
-  {
-   "name": "Leslie Odom, Jr: The Christmas Tour at Smart Financial Centre",
-   "date": "2026-11-28",
-   "venue": "Smart Financial Centre at Sugar Land",
-   "town": "Sugar Land",
-   "url": "https://365thingsinhouston.com/calendar/leslie-odom-jr-the-christmas-tour-at-smart-financial-centre/",
-   "source": "365 Things in Houston"
-  },
-  {
-   "name": "The Complete Walking Tour of Houston: History, Architecture & Street Art in Down",
-   "date": "2026-11-29",
-   "venue": "Lyric Market",
-   "town": "Houston",
-   "url": "https://365thingsinhouston.com/calendar/the-complete-walking-tour-of-houston-history-architecture-street-art-in-downtown-2026-51/",
-   "source": "365 Things in Houston"
-  },
-  {
-   "name": "Outlander In Concert at Smart Financial Centre",
-   "date": "2026-11-29",
-   "venue": "Smart Financial Centre at Sugar Land",
-   "town": "Sugar Land",
-   "url": "https://365thingsinhouston.com/calendar/outlander-in-concert-at-smart-financial-centre/",
-   "source": "365 Things in Houston"
   },
   {
    "name": "Disney Worlds Collide Concert Tour: Descendants, Zombies & Camp Rock at Toyota C",
@@ -506,6 +368,85 @@
    "source": "365 Things in Houston"
   },
   {
+   "name": "The Christmas Train",
+   "date": "2026-12-04",
+   "venue": "Victory Camp",
+   "town": "Alvin",
+   "url": "https://houston.kidsoutandabout.com/content/christmas-train-0",
+   "source": "Kids Out and About Houston",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Homeschool Academy: Brick to Screen – Robotics & Filmmaking Lab",
+   "date": "2026-12-04",
+   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
+   "town": "#603",
+   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-brick-screen-%E2%80%93-robotics-filmmaking-lab",
+   "source": "Kids Out and About Houston",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Homeschool Academy: Cosplay, Prop Design & Makeup FX",
+   "date": "2026-12-04",
+   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
+   "town": "#603",
+   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-cosplay-prop-design-makeup-fx",
+   "source": "Kids Out and About Houston",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Homeschool Academy: Stop Motion Animation",
+   "date": "2026-12-04",
+   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
+   "town": "#603",
+   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-stop-motion-animation",
+   "source": "Kids Out and About Houston",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Homeschool Academy Video Editing Course",
+   "date": "2026-12-04",
+   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
+   "town": "#603 Houston",
+   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-video-editing-course",
+   "source": "Kids Out and About Houston",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Homeschool Academy Youth Filmmaking",
+   "date": "2026-12-04",
+   "venue": "Six Pixels Film & STEM Academy 7676 North Fwy",
+   "town": "#603 Houston",
+   "url": "https://houston.kidsoutandabout.com/content/homeschool-academy-youth-filmmaking",
+   "source": "Kids Out and About Houston",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Storytime on The Terrace",
+   "date": "2026-12-04",
+   "venue": "Montrose Collective",
+   "town": "Houston",
+   "url": "https://houston.kidsoutandabout.com/content/storytime-terrace-1",
+   "source": "Kids Out and About Houston",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Texas Stampede II: Tokyo Joshi Pro Wrestling: Opening Night at Pasadena Conventi",
+   "date": "2026-12-04",
+   "venue": "Pasadena Convention Center & Municipal Fairgrounds",
+   "town": "La Porte",
+   "url": "https://365thingsinhouston.com/calendar/japanese-pro-wrestling-cultural-festival-opening-night-at-pasadena-convention-center/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Things to Do in Houston this Weekend of December 4 – 6: FORMIDABLE AZNAVOUR Conc",
+   "date": "2026-12-04",
+   "venue": "",
+   "town": "",
+   "url": "https://www.houstononthecheap.com/top-events-in-houston-december-4-december-6-2026/",
+   "source": "Houston on the Cheap"
+  },
+  {
    "name": "Chris Tucker Live at Smart Financial Centre",
    "date": "2026-12-05",
    "venue": "Smart Financial Centre at Sugar Land",
@@ -535,6 +476,14 @@
    "venue": "Steinway Selection Center of Houston",
    "town": "Houston",
    "url": "https://365thingsinhouston.com/calendar/roco-connections-eva-burmeister-in-concert-at-steinway-selection-center-of-houston/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Texas Stampede II: Tokyo Joshi Pro Wrestling: Opening Night at Pasadena Conventi",
+   "date": "2026-12-05",
+   "venue": "Pasadena Convention Center & Municipal Fairgrounds",
+   "town": "La Porte",
+   "url": "https://365thingsinhouston.com/calendar/japanese-pro-wrestling-cultural-festival-opening-night-at-pasadena-convention-center-2/",
    "source": "365 Things in Houston"
   },
   {
@@ -599,6 +548,78 @@
    "venue": "Toyota Center",
    "town": "Houston",
    "url": "https://365thingsinhouston.com/calendar/trans-siberian-orchestra-the-ghosts-of-christmas-eve-at-toyota-center-2026-1/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Comedian Joey Diaz at Smart Financial Centre",
+   "date": "2026-12-12",
+   "venue": "Smart Financial Centre at Sugar Land",
+   "town": "Sugar Land",
+   "url": "https://365thingsinhouston.com/calendar/comedian-joey-diaz-at-smart-financial-centre/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "The Complete Walking Tour of Houston: History, Architecture & Street Art in Down",
+   "date": "2026-12-12",
+   "venue": "Lyric Market",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/the-complete-walking-tour-of-houston-history-architecture-street-art-in-downtown-2026-54/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Frost Fest at Frost Town Brewing",
+   "date": "2026-12-12",
+   "venue": "Frost Town Brewing",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/frost-fest-at-frost-town-brewing-2026/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Houston Boychoir: Winter Concert at St. Martin’s Episcopal Church",
+   "date": "2026-12-12",
+   "venue": "St. Martin’s Episcopal Church",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/houston-boychoir-winter-concert-at-st-martins-episcopal-church/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Houston Hoopfest: Florida State vs. Texas A&M & Texas vs. Miami at Toyota Center",
+   "date": "2026-12-12",
+   "venue": "Toyota Center",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/houston-hoopfest-at-toyota-center/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Candlelight Concert: Tribute to Dolly Parton at Lone Star Flight Museum",
+   "date": "2026-12-13",
+   "venue": "Lone Star Flight Museum",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/candlelight-concert-tribute-to-dolly-parton-at-lone-star-flight-museum/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "The Complete Walking Tour of Houston: History, Architecture & Street Art in Down",
+   "date": "2026-12-13",
+   "venue": "Lyric Market",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/the-complete-walking-tour-of-houston-history-architecture-street-art-in-downtown-2026-55/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Houston Hoopfest: UH vs. LSU Men’s & Women’s at Toyota Center",
+   "date": "2026-12-13",
+   "venue": "Toyota Center",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/houston-hoopfest-at-toyota-center-2/",
+   "source": "365 Things in Houston"
+  },
+  {
+   "name": "Lone Star Christmas at Houston’s First Baptist Church Downtown Campus",
+   "date": "2026-12-13",
+   "venue": "Houston’s First Baptist Church Downtown Campus",
+   "town": "Houston",
+   "url": "https://365thingsinhouston.com/calendar/lone-star-christmas-at-houstons-first-baptist-church-downtown-campus/",
    "source": "365 Things in Houston"
   }
  ]

@@ -1,966 +1,22 @@
 {
  "schema": "lantern-events/v1",
  "region": "west-alabama",
- "generated_at": "2026-11-30T18:24:00Z",
+ "generated_at": "2026-12-04T18:23:47Z",
  "events": [
-  {
-   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Ball Room Dancing",
-   "date": "2026-11-30",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/ball-room-dancing-22/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Breakfast Club at Vestavia Hills Library",
-   "date": "2026-11-30",
-   "venue": "Vestavia Hills Library in the Forest",
-   "town": "Vestavia Hills",
-   "url": "https://birminghammomcollective.com/event/breakfast-club-at-vestavia-hills-library/2026-11-30/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Brick’d Up Step Aerobics",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/brickd-up-step-aerobics-91/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Burdock Book Collective: Author Talk with Alice Miranda Ollstein",
-   "date": "2026-11-30",
-   "venue": "Saturn, 200 41st Street S, Birmingham, AL, 35222",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/burdock-book-collective-author-talk-with-alice-miranda-ollstein/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Cardio Drumming",
-   "date": "2026-11-30",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/cardio-drumming-28/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Christmas at the Alys Stephens Center",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/christmas-at-the-alys-stephens-center/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Christmas at the Falls",
-   "date": "2026-11-30",
-   "venue": "Noccalula Falls Park and Campground",
-   "town": "Gadsden",
-   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-11-30/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio art classes for young artists in Grades 2-12",
-   "date": "2026-11-30",
-   "venue": "Space One Eleven Arts Center",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-2-12/2026-11-30/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio Art Classes for Young Artists in Grades 4-5",
-   "date": "2026-11-30",
-   "venue": "Space One Eleven, 2409 2nd Ave N, Birmingham, AL 35203, USA",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-4-5/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
-   "date": "2026-11-30",
-   "venue": "Leeds Arts Council",
-   "town": "Leeds",
-   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "First Mile Club",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/first-mile-club-21/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Fitness Forward",
-   "date": "2026-11-30",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/fitness-forward-20/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "GirlSpring SHE Camp July 2026",
-   "date": "2026-11-30",
-   "venue": "Artplay",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Glow Wild at Birmingham Zoo",
-   "date": "2026-11-30",
-   "venue": "Birmingham Zoo",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/glow-wild-at-birmingham-zoo/2026-11-30/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Lights of Noel",
-   "date": "2026-11-30",
-   "venue": "Birmingham Race Course",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-11-30/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Magic of Lights",
-   "date": "2026-11-30",
-   "venue": "Alabama Adventure & Splash Adventure",
-   "town": "Bessemer",
-   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-11-30/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Men’s Pickleball League",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/mens-pickleball-league-31/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Mondays Are Better with $5 Quesadillas",
-   "date": "2026-11-30",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/mondays-are-better-with-5-quesadillas/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Northside Neighborhood Pickleball Night",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/northside-neighborhood-pickleball-night-39/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Potluck Luncheon",
-   "date": "2026-11-30",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/potluck-luncheon-7/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Renata The Band Hits The Roof!",
-   "date": "2026-11-30",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
-   "date": "2026-11-30",
-   "venue": "Vulcan Park and Museum",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "The Shark Is Broken",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
-   "date": "2026-11-30",
-   "venue": "McWane Science Center",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sweethearts Special",
-   "date": "2026-11-30",
-   "venue": "Heart of Dixie Railroad Museum",
-   "town": "Calera",
-   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-11-30/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Titusville Branch Creative Horizons After-School Reading Club",
-   "date": "2026-11-30",
-   "venue": "Titusville Library",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/titusville-branch-creative-horizons-after-school-reading-club/2026-11-30/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Vibe Flow",
-   "date": "2026-11-30",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/vibe-flow-9/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Beginner Line Dancing",
-   "date": "2026-12-01",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/beginner-line-dancing-22/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Christmas at the Falls",
-   "date": "2026-12-01",
-   "venue": "Noccalula Falls Park and Campground",
-   "town": "Gadsden",
-   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Christmas Tree Lighting",
-   "date": "2026-12-01",
-   "venue": "– Hoover City Hall 100 Municipal Drive Hoover AL 35216",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/christmas-tree-lighting-2/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Christmas with Chris Tomlin",
-   "date": "2026-12-01",
-   "venue": "Alabama Theatre",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/christmas-with-chris-tomlin/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Christmas with Chris Tomlin – 2nd Show Added!",
-   "date": "2026-12-01",
-   "venue": "Alabama Theatre",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/christmas-with-chris-tomlin/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio art classes for young artists in Grades 2-12",
-   "date": "2026-12-01",
-   "venue": "Space One Eleven Arts Center",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-2-12/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio art classes for young artists in grades 2-3",
-   "date": "2026-12-01",
-   "venue": "Space One Eleven, 2409 2nd Ave N, Birmingham, AL 35203, USA",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-2-3/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Coed Pickleball Fall League",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/coed-pickleball-fall-league-11/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
-   "date": "2026-12-01",
-   "venue": "Leeds Arts Council",
-   "town": "Leeds",
-   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Don Howard & Homer Hickam – Don Howard’s American Authors",
-   "date": "2026-12-01",
-   "venue": "Alabama Booksmith",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/don-howard-homer-hickam-don-howards-american-authors/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Family Night at Frothy Monkey",
-   "date": "2026-12-01",
-   "venue": "Frothy Monkey Homewood",
-   "town": "Homewood",
-   "url": "https://birminghammomcollective.com/event/family-night-at-frothy-monkey/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Forest Futsal Academy Training Session",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/forest-futsal-academy-training-session/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "GirlSpring SHE Camp July 2026",
-   "date": "2026-12-01",
-   "venue": "Artplay",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Glow Wild at Birmingham Zoo",
-   "date": "2026-12-01",
-   "venue": "Birmingham Zoo",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/glow-wild-at-birmingham-zoo/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Group Therapy for Women Navigating Infertility",
-   "date": "2026-12-01",
-   "venue": "Empower Counseling",
-   "town": "Mountain Brook",
-   "url": "https://birminghammomcollective.com/event/group-therapy-for-women-navigating-infertility/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Improver Line Dancing",
-   "date": "2026-12-01",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/improver-line-dancing-17/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Intermediate Line Dancing",
-   "date": "2026-12-01",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/intermediate-line-dancing-17/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Last quarter 6:09am",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/last-quarter-609am/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Lights of Noel",
-   "date": "2026-12-01",
-   "venue": "Birmingham Race Course",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Magic City Futbol",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/magic-city-futbol-115/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Magic of Lights",
-   "date": "2026-12-01",
-   "venue": "Alabama Adventure & Splash Adventure",
-   "town": "Bessemer",
-   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "PilatesFlow",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/pilatesflow-20/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Pop-in-Play at Avondale Regional Branch Library",
-   "date": "2026-12-01",
-   "venue": "Avondale Regional Library",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/pop-in-play-at-avondale-regional-branch-library/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "PrimalFLOW",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/primalflow-14/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Renata The Band Hits The Roof!",
-   "date": "2026-12-01",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
-   "date": "2026-12-01",
-   "venue": "Vulcan Park and Museum",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sleigh Bells & Symphony: A Holiday Classic",
-   "date": "2026-12-01",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/sleigh-bells-symphony-a-holiday-classic/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Storytime at Columbiana Public Library",
-   "date": "2026-12-01",
-   "venue": "Columbiana Public Library",
-   "town": "Columbiana",
-   "url": "https://birminghammomcollective.com/event/storytime-at-columbiana-public-library/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Storytime at Helena Public Library",
-   "date": "2026-12-01",
-   "venue": "Helena Jane B. Holmes Public Library",
-   "town": "Helena",
-   "url": "https://birminghammomcollective.com/event/storytime-at-helena-public-library/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
-   "date": "2026-12-01",
-   "venue": "McWane Science Center",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sweethearts Special",
-   "date": "2026-12-01",
-   "venue": "Heart of Dixie Railroad Museum",
-   "town": "Calera",
-   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "TENDER TUESDAYS AT THE ROOF!",
-   "date": "2026-12-01",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/tender-tuesdays-at-the-roof/2026-12-01/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Toddler A-Go-Go at Vestavia Hills Library",
-   "date": "2026-12-01",
-   "venue": "Vestavia Hills Library in the Forest",
-   "town": "Vestavia Hills",
-   "url": "https://birminghammomcollective.com/event/toddler-a-go-go-at-vestavia-hills-library-3/2026-12-01/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Christmas at the Falls",
-   "date": "2026-12-02",
-   "venue": "Noccalula Falls Park and Campground",
-   "town": "Gadsden",
-   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio art classes for young artists in Grades 2-12",
-   "date": "2026-12-02",
-   "venue": "Space One Eleven Arts Center",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-2-12/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio art classes for young artists in grades 6-8",
-   "date": "2026-12-02",
-   "venue": "Space One Eleven, 2409 2nd Ave N, Birmingham, AL 35203, USA",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-6-8/2026-12-02/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Crohn’s & Colitis Foundation Bingo Night",
-   "date": "2026-12-02",
-   "venue": "Cahaba Brewing",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/crohns-colitis-foundation-bingo-night/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "DanceFLOW",
-   "date": "2026-12-02",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/danceflow-9/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "EPIC Parenting — Free 6-Week Parenting Class (Morning Sessions)",
-   "date": "2026-12-02",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/epic-parenting-free-6-week-parenting-class-morning-sessions/2026-12-02/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Gentle Yoga",
-   "date": "2026-12-02",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/gentle-yoga-23/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "GirlSpring SHE Camp July 2026",
-   "date": "2026-12-02",
-   "venue": "Artplay",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-02/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Glow Wild at Birmingham Zoo",
-   "date": "2026-12-02",
-   "venue": "Birmingham Zoo",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/glow-wild-at-birmingham-zoo/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
-   "date": "2026-12-02",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-02/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Lights of Noel",
-   "date": "2026-12-02",
-   "venue": "Birmingham Race Course",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Magic of Lights",
-   "date": "2026-12-02",
-   "venue": "Alabama Adventure & Splash Adventure",
-   "town": "Bessemer",
-   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Merry and Bright Under the Stadium Lights",
-   "date": "2026-12-02",
-   "venue": "Bryant-Denny Stadium",
-   "town": "Tuscaloosa",
-   "url": "https://birminghammomcollective.com/event/merry-and-bright-under-the-stadium-lights/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Promenaders",
-   "date": "2026-12-02",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/promenaders-8/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
-   "date": "2026-12-02",
-   "venue": "Vulcan Park and Museum",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-02/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Story Time at the Birmingham Zoo",
-   "date": "2026-12-02",
-   "venue": "Birmingham Zoo",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/story-time-at-the-birmingham-zoo/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
-   "date": "2026-12-02",
-   "venue": "McWane Science Center",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-02/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sweethearts Special",
-   "date": "2026-12-02",
-   "venue": "Heart of Dixie Railroad Museum",
-   "town": "Calera",
-   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-02/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Tinker Time for Tots at North Shelby Library",
-   "date": "2026-12-02",
-   "venue": "North Shelby Library",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/tinker-time-for-tots-at-north-shelby-library/2026-12-02/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Tiny Tumblers",
-   "date": "2026-12-02",
-   "venue": "Pinson Public Library",
-   "town": "Pinson",
-   "url": "https://birminghammomcollective.com/event/tiny-tumblers-6/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Zumba Gold",
-   "date": "2026-12-02",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/zumba-gold-18/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "$3 Red Cup Specials: Weekend Warmup",
-   "date": "2026-12-03",
-   "venue": "Tin Roof Birmingham",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/3-red-cup-specials-weekend-warmup/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Alabama Institute for Deaf and Blind – Birmingham Regional Center Open House",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/alabama-institute-for-deaf-and-blind-birmingham-regional-center-open-house/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Children’s Aid Society of Alabama’s Community Impact Luncheon",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/childrens-aid-society-of-alabamas-community-impact-luncheon/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Christmas at the Falls",
-   "date": "2026-12-03",
-   "venue": "Noccalula Falls Park and Campground",
-   "town": "Gadsden",
-   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio art classes for young artists in Grades 2-12",
-   "date": "2026-12-03",
-   "venue": "Space One Eleven Arts Center",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-2-12/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "City Center Art Fall 2026 – Studio art classes for young artists in grades 9-12",
-   "date": "2026-12-03",
-   "venue": "Space One Eleven, 2409 2nd Ave N, Birmingham, AL 35203, USA",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/city-center-art-fall-2026-studio-art-classes-for-young-artists-in-grades-9-12/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Community Impact Luncheon with Children’s Aid Society of Alabama",
-   "date": "2026-12-03",
-   "venue": "B&A Warehouse",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/community-impact-luncheon-with-childrens-aid-society-of-alabama/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Cullman Christkindlmarkt",
-   "date": "2026-12-03",
-   "venue": "Depot Park",
-   "town": "Cullman",
-   "url": "https://birminghammomcollective.com/event/cullman-christkindlmarkt/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
-   "date": "2026-12-03",
-   "venue": "Leeds Arts Council",
-   "town": "Leeds",
-   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Forest Futsal Academy Training Session",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/forest-futsal-academy-training-session/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "GirlSpring SHE Camp July 2026",
-   "date": "2026-12-03",
-   "venue": "Artplay",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Glow Wild at Birmingham Zoo",
-   "date": "2026-12-03",
-   "venue": "Birmingham Zoo",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/glow-wild-at-birmingham-zoo/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Karaoke Kickback",
-   "date": "2026-12-03",
-   "venue": "Jazzi’s On 3rd Music Gallery",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/karaoke-kickback/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Lights of Noel",
-   "date": "2026-12-03",
-   "venue": "Birmingham Race Course",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Magic City Futbol",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/magic-city-futbol-116/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Magic of Lights",
-   "date": "2026-12-03",
-   "venue": "Alabama Adventure & Splash Adventure",
-   "town": "Bessemer",
-   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Merry and Bright Under the Stadium Lights",
-   "date": "2026-12-03",
-   "venue": "Bryant-Denny Stadium",
-   "town": "Tuscaloosa",
-   "url": "https://birminghammomcollective.com/event/merry-and-bright-under-the-stadium-lights/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Mommies Who Run Run Club",
-   "date": "2026-12-03",
-   "venue": "Veteran’s Park",
-   "town": "Hoover",
-   "url": "https://birminghammomcollective.com/event/mommies-who-run-run-club/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Movie Madness",
-   "date": "2026-12-03",
-   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/movie-madness-8/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Painting Acrylic Abstracts with Madison Faile",
-   "date": "2026-12-03",
-   "venue": "Forstall Art Center",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/painting-acrylic-abstracts-with-madison-faile-3/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Pickleball Clinics",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/pickleball-clinics-233/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Red Mountain Theatre Holiday Spectacular",
-   "date": "2026-12-03",
-   "venue": "Red Mountain Theatre",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/red-mountain-theatre-holiday-spectacular/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Renata The Band Hits The Roof!",
-   "date": "2026-12-03",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
-   "date": "2026-12-03",
-   "venue": "Vulcan Park and Museum",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "The Shark Is Broken",
-   "date": "2026-12-03",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Stained Glass Spinner Workshop",
-   "date": "2026-12-03",
-   "venue": "Make It 52",
-   "town": "Helena",
-   "url": "https://birminghammomcollective.com/event/stained-glass-spinner-workshop/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Story Time at the Birmingham Zoo",
-   "date": "2026-12-03",
-   "venue": "Birmingham Zoo",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/story-time-at-the-birmingham-zoo/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Storytime at Helena Public Library",
-   "date": "2026-12-03",
-   "venue": "Helena Jane B. Holmes Public Library",
-   "town": "Helena",
-   "url": "https://birminghammomcollective.com/event/storytime-at-helena-public-library/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
-   "date": "2026-12-03",
-   "venue": "McWane Science Center",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sweet Peas Story Time at Calera Public Library",
-   "date": "2026-12-03",
-   "venue": "Calera Roy Downs Memorial Library",
-   "town": "Calera",
-   "url": "https://birminghammomcollective.com/event/sweet-peas-story-time-at-calera-public-library/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Sweethearts Special",
-   "date": "2026-12-03",
-   "venue": "Heart of Dixie Railroad Museum",
-   "town": "Calera",
-   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-03/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Time for Tales at Avondale Regional Branch Library",
-   "date": "2026-12-03",
-   "venue": "Avondale Regional Library",
-   "town": "Birmingham",
-   "url": "https://birminghammomcollective.com/event/time-for-tales-at-avondale-regional-branch-library/2026-12-03/",
-   "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Trussville and USA Jeopardy",
-   "date": "2026-12-03",
-   "venue": "Trussville Public Library",
-   "town": "Trussville",
-   "url": "https://bhamnow.com/bhamn-event/trussville-and-usa-jeopardy/",
-   "source": "Bham Now"
-  },
   {
    "name": "$5 Bags of Groceries at Bid Llama",
    "date": "2026-12-04",
    "venue": "",
    "town": "",
    "url": "https://bhamnow.com/bhamn-event/5-bags-of-groceries-at-bid-llama/2026-12-04/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
+   "date": "2026-12-04",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-04/",
    "source": "Bham Now"
   },
   {
@@ -1124,6 +180,14 @@
    "source": "Bham Now"
   },
   {
+   "name": "The Shark Is Broken",
+   "date": "2026-12-04",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-04/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Small Fry Friday at Albert L Scott Library",
    "date": "2026-12-04",
    "venue": "Albert L. Scott Library – Alabaster Library",
@@ -1196,6 +260,22 @@
    "source": "Bham Now"
   },
   {
+   "name": "2026 Holiday CahaBAZAAR",
+   "date": "2026-12-05",
+   "venue": "Cahaba Brewing Co.",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/2026-holiday-cahabazaar/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Alabama Waldorf School Holiday Faire",
+   "date": "2026-12-05",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/alabama-waldorf-school-holiday-faire/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Alloy Personal Training Opening Event",
    "date": "2026-12-05",
    "venue": "",
@@ -1212,11 +292,43 @@
    "source": "Bham Now"
   },
   {
+   "name": "Avondale Park Holiday Tree Lighting",
+   "date": "2026-12-05",
+   "venue": "Avondale Park",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/avondale-park-holiday-tree-lighting/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Beginner’s Guide to Sourdough",
+   "date": "2026-12-05",
+   "venue": "University Pickers – Huntsville",
+   "town": "Huntsville",
+   "url": "https://bhamnow.com/bhamn-event/beginners-guide-to-sourdough-5/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Booty Camp by MyOwn BodyGoals",
+   "date": "2026-12-05",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/booty-camp-by-myown-bodygoals/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Breakfast with Santa",
    "date": "2026-12-05",
    "venue": "Birmingham Zoo",
    "town": "Birmingham",
    "url": "https://birminghammomcollective.com/event/breakfast-with-santa/2026-12-05/1/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Breakfast with Santa at Hotel Wildemont",
+   "date": "2026-12-05",
+   "venue": "Habitat Feed & Social at Hotel Wildemont",
+   "town": "Mountain Brook",
+   "url": "https://birminghammomcollective.com/event/breakfast-with-santa-at-hotel-wildemont/2026-12-05/",
    "source": "Birmingham Mom Collective"
   },
   {
@@ -1252,6 +364,14 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
+   "date": "2026-12-05",
+   "venue": "Leeds Arts Council",
+   "town": "Leeds",
+   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-05/",
+   "source": "Bham Now"
+  },
+  {
    "name": "GirlSpring SHE Camp July 2026",
    "date": "2026-12-05",
    "venue": "Artplay",
@@ -1284,12 +404,36 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
+   "date": "2026-12-05",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-05/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Lights of Noel",
    "date": "2026-12-05",
    "venue": "Birmingham Race Course",
    "town": "Birmingham",
    "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-05/",
    "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Los Tigres del Norte",
+   "date": "2026-12-05",
+   "venue": "The BJCC",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/los-tigres-del-norte/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Magic City Blues Society Annual Blues Ball 2026",
+   "date": "2026-12-05",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/magic-city-blues-society-annual-blues-ball-2026/",
+   "source": "Bham Now"
   },
   {
    "name": "Magic of Lights",
@@ -1316,12 +460,12 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "New Car Seat Safety Standards: What Parents Need to Know Now",
+   "name": "Next Stop Comedy at The Loft at Birmingham District Brewing",
    "date": "2026-12-05",
    "venue": "",
    "town": "",
-   "url": "https://birminghamparent.com/new-car-seat-safety-standards-what-parents-need-to-know-now/",
-   "source": "Birmingham Parent"
+   "url": "https://bhamnow.com/bhamn-event/next-stop-comedy-at-the-loft-at-birmingham-district-brewing/",
+   "source": "Bham Now"
   },
   {
    "name": "Nordic Walking at Aldridge Gardens",
@@ -1380,6 +524,14 @@
    "source": "Bham Now"
   },
   {
+   "name": "SEC Championship Low Country Boil",
+   "date": "2026-12-05",
+   "venue": "Crestwood Tavern",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/sec-championship-low-country-boil/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Story Time at the Birmingham Zoo",
    "date": "2026-12-05",
    "venue": "Birmingham Zoo",
@@ -1388,11 +540,51 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "Sunset Sessions",
+   "date": "2026-12-05",
+   "venue": "Tin Roof Birmingham",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/sunset-sessions/2026-12-05/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sunset Sessions!",
+   "date": "2026-12-05",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/sunset-sessions-2/2026-12-05/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
+   "date": "2026-12-05",
+   "venue": "McWane Science Center",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-05/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Sweethearts Special",
    "date": "2026-12-05",
    "venue": "Heart of Dixie Railroad Museum",
    "town": "Calera",
    "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-05/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "This is Christmas: A Motown Experience! | Birmingham, AL",
+   "date": "2026-12-05",
+   "venue": "Carver Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/this-is-christmas-a-motown-experience-birmingham-al/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Vulcan’s Holidays on the Mountain",
+   "date": "2026-12-05",
+   "venue": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/vulcans-holidays-on-the-mountain/",
    "source": "Bham Now"
   },
   {
@@ -1412,11 +604,11 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
-   "date": "2026-12-06",
+   "name": "ZUMBA by R.E.A.L Fine Fitness",
+   "date": "2026-12-05",
    "venue": "",
    "town": "",
-   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-06/",
+   "url": "https://bhamnow.com/bhamn-event/zumba-by-r-e-a-l-fine-fitness/",
    "source": "Bham Now"
   },
   {
@@ -1436,30 +628,6 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
-   "date": "2026-12-06",
-   "venue": "Leeds Arts Council",
-   "town": "Leeds",
-   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Forest Futsal Academy Training Session",
-   "date": "2026-12-06",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/forest-futsal-academy-training-session/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "GirlSpring SHE Camp July 2026",
-   "date": "2026-12-06",
-   "venue": "Artplay",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Glow Wild at Birmingham Zoo",
    "date": "2026-12-06",
    "venue": "Birmingham Zoo",
@@ -1468,44 +636,12 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Grand Menorah Lighting at The Summit",
-   "date": "2026-12-06",
-   "venue": "The Summit Birmingham",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/grand-menorah-lighting-at-the-summit/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Jazz Brunch",
-   "date": "2026-12-06",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/jazz-brunch/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
-   "date": "2026-12-06",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Light of Heaven",
    "date": "2026-12-06",
    "venue": "Briarwood Presbyterian Church",
    "town": "Birmingham",
    "url": "https://birminghammomcollective.com/event/light-of-heaven/",
    "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Light Up the Night",
-   "date": "2026-12-06",
-   "venue": "First Lutheran Church",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/light-up-the-night/",
-   "source": "Bham Now"
   },
   {
    "name": "Light Up the Night at First",
@@ -1532,44 +668,12 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Mindful Nature Walk",
-   "date": "2026-12-06",
-   "venue": "Red Mountain Park",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/mindful-nature-walk/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Red Mountain Theatre Holiday Spectacular",
    "date": "2026-12-06",
    "venue": "Red Mountain Theatre",
    "town": "Birmingham",
    "url": "https://birminghammomcollective.com/event/red-mountain-theatre-holiday-spectacular/2026-12-06/",
    "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Renata The Band Hits The Roof!",
-   "date": "2026-12-06",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
-   "date": "2026-12-06",
-   "venue": "Vulcan Park and Museum",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "The Shark Is Broken",
-   "date": "2026-12-06",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-06/",
-   "source": "Bham Now"
   },
   {
    "name": "Stained Glass Spinner Workshop",
@@ -1588,46 +692,6 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Studio School: Cyanotype Workshop with Jillian Marie Browning",
-   "date": "2026-12-06",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/studio-school-cyanotype-workshop-with-jillian-marie-browning/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sunday Best: Stand-Up Comedy at House Eleven",
-   "date": "2026-12-06",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/sunday-best-stand-up-comedy-at-house-eleven-2/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
-   "date": "2026-12-06",
-   "venue": "McWane Science Center",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sweethearts Special",
-   "date": "2026-12-06",
-   "venue": "Heart of Dixie Railroad Museum",
-   "town": "Calera",
-   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-06/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Vienna Light Orchestra Christmas Tour 2026",
-   "date": "2026-12-06",
-   "venue": "BJCC Concert Hall",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/vienna-light-orchestra-christmas-tour-2026/2026-12-06/1/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Vienna Light Orchestra Christmas Tour 2026",
    "date": "2026-12-06",
    "venue": "",
@@ -1636,19 +700,19 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Wheelchair Pickleball",
-   "date": "2026-12-06",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/wheelchair-pickleball-3/",
-   "source": "Bham Now"
-  },
-  {
    "name": "A Motown Christmas",
    "date": "2026-12-07",
    "venue": "Alabama Theatre",
    "town": "Birmingham",
    "url": "https://bhamnow.com/bhamn-event/a-motown-christmas/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
+   "date": "2026-12-07",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-07/",
    "source": "Bham Now"
   },
   {
@@ -1820,6 +884,14 @@
    "source": "Bham Now"
   },
   {
+   "name": "The Shark Is Broken",
+   "date": "2026-12-07",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-07/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Survival of the Slowest Opening Day – Saturday 6/13",
    "date": "2026-12-07",
    "venue": "McWane Science Center",
@@ -1980,6 +1052,22 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "Palm Royale – The Great Escape at Petro Facial Plastic Surgery",
+   "date": "2026-12-08",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/palm-royale-the-great-escape-at-petro-facial-plastic-surgery/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Palm Royale – The Great Escape at Petro Facial Plastic Surgery",
+   "date": "2026-12-08",
+   "venue": "Petro Facial Plastic Surgery",
+   "town": "Vestavia Hills",
+   "url": "https://birminghammomcollective.com/event/palm-royale-the-great-escape-at-petro-facial-plastic-surgery/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
    "name": "PilatesFlow",
    "date": "2026-12-08",
    "venue": "",
@@ -2001,6 +1089,14 @@
    "venue": "",
    "town": "",
    "url": "https://bhamnow.com/bhamn-event/primalflow-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Renata The Band Hits The Roof!",
+   "date": "2026-12-08",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-08/",
    "source": "Bham Now"
   },
   {
@@ -2068,30 +1164,6 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
-   "date": "2026-12-09",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-09/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Bingo & Karaoke Night at The Roof!",
-   "date": "2026-12-09",
-   "venue": "Tin Roof Birmingham",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/bingo-karaoke-night-at-the-roof/2026-12-09/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Brick’d Up Step Aerobics",
-   "date": "2026-12-09",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/brickd-up-step-aerobics-95/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Carnetta Davis on Collecting and the Shape of Roll Call",
    "date": "2026-12-09",
    "venue": "",
@@ -2140,14 +1212,6 @@
    "source": "Bham Now"
   },
   {
-   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
-   "date": "2026-12-09",
-   "venue": "Leeds Arts Council",
-   "town": "Leeds",
-   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-09/",
-   "source": "Bham Now"
-  },
-  {
    "name": "EPIC Parenting — Free 6-Week Parenting Class (Morning Sessions)",
    "date": "2026-12-09",
    "venue": "",
@@ -2188,14 +1252,6 @@
    "source": "Bham Now"
   },
   {
-   "name": "Landon Talks: ‘Twas the Night Before Christmas, Y’all (comedy show)",
-   "date": "2026-12-09",
-   "venue": "StarDome",
-   "town": "Hoover",
-   "url": "https://bhamnow.com/bhamn-event/landon-talks-twas-the-night-before-christmas-yall-comedy-show/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Lights of Noel",
    "date": "2026-12-09",
    "venue": "Birmingham Race Course",
@@ -2228,6 +1284,14 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "Pictures With Santa!",
+   "date": "2026-12-09",
+   "venue": "– Hoover AL 35216",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/pictures-with-santa/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Red Mountain Theatre Holiday Spectacular",
    "date": "2026-12-09",
    "venue": "Red Mountain Theatre",
@@ -2236,27 +1300,11 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Renata The Band Hits The Roof!",
-   "date": "2026-12-09",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-09/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
    "date": "2026-12-09",
    "venue": "Vulcan Park and Museum",
    "town": "Birmingham",
    "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-09/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "The Shark Is Broken",
-   "date": "2026-12-09",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-09/",
    "source": "Bham Now"
   },
   {
@@ -2284,22 +1332,6 @@
    "source": "Bham Now"
   },
   {
-   "name": "Trivia at BDBC",
-   "date": "2026-12-09",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/trivia-at-bdbc/2026-12-09/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Trivia at Birmingham District Brewing Co",
-   "date": "2026-12-09",
-   "venue": "2201 2nd Ave S",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/trivia-at-birmingham-district-brewing-co/2026-12-09/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Walk Through Nativity at Briarwood Presbyterian Church",
    "date": "2026-12-09",
    "venue": "Briarwood Presbyterian Church",
@@ -2313,6 +1345,14 @@
    "venue": "Tin Roof Birmingham",
    "town": "Birmingham",
    "url": "https://bhamnow.com/bhamn-event/3-red-cup-specials-weekend-warmup/2026-12-10/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
+   "date": "2026-12-10",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-10/",
    "source": "Bham Now"
   },
   {
@@ -2468,6 +1508,14 @@
    "source": "Bham Now"
   },
   {
+   "name": "The Shark Is Broken",
+   "date": "2026-12-10",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-10/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Stop the Autoimmune Domino Effect: Intro to Health & Wellness",
    "date": "2026-12-10",
    "venue": "University Pickers – Huntsville",
@@ -2556,6 +1604,14 @@
    "source": "Bham Now"
   },
   {
+   "name": "Catch the Rising Stars: Home for the Holidays",
+   "date": "2026-12-11",
+   "venue": "Birmingham, AL",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/catch-the-rising-stars-home-for-the-holidays/2026-12-11/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Christmas at the Falls",
    "date": "2026-12-11",
    "venue": "Noccalula Falls Park and Campground",
@@ -2596,6 +1652,22 @@
    "source": "Bham Now"
   },
   {
+   "name": "Friday Night Pickleball Social",
+   "date": "2026-12-11",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/friday-night-pickleball-social-9/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Friday Night Pickleball Social: Christmas Ugly Sweater Edition",
+   "date": "2026-12-11",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/friday-night-pickleball-social-christmas-ugly-sweater-edition/",
+   "source": "Bham Now"
+  },
+  {
    "name": "GirlSpring SHE Camp July 2026",
    "date": "2026-12-11",
    "venue": "Artplay",
@@ -2625,6 +1697,14 @@
    "venue": "",
    "town": "",
    "url": "https://bhamnow.com/bhamn-event/irondale-arts-council-arts-and-fine-crafts-show/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "It’s a Wonderful Life: Live!",
+   "date": "2026-12-11",
+   "venue": "Terrific New Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/its-a-wonderful-life-live/2026-12-11/",
    "source": "Bham Now"
   },
   {
@@ -2668,6 +1748,14 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "Renata The Band Hits The Roof!",
+   "date": "2026-12-11",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-11/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
    "date": "2026-12-11",
    "venue": "Vulcan Park and Museum",
@@ -2697,6 +1785,14 @@
    "venue": "Tin Roof Birmingham",
    "town": "Birmingham",
    "url": "https://bhamnow.com/bhamn-event/sunset-sessions/2026-12-11/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sunset Sessions!",
+   "date": "2026-12-11",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/sunset-sessions-2/2026-12-11/",
    "source": "Bham Now"
   },
   {
@@ -2748,22 +1844,6 @@
    "source": "Bham Now"
   },
   {
-   "name": "A Pelham Hometown Christmas Parade, Ice Skating, and more!",
-   "date": "2026-12-12",
-   "venue": "Pelham Civic Complex and Ice Arena",
-   "town": "Pelham",
-   "url": "https://bhamnow.com/bhamn-event/a-pelham-hometown-christmas-parade-ice-skating-and-more/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
-   "date": "2026-12-12",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Adventus Christmas at Majestic Caverns",
    "date": "2026-12-12",
    "venue": "Majestic Caverns",
@@ -2788,19 +1868,11 @@
    "source": "Bham Now"
   },
   {
-   "name": "Bikes & Claus",
+   "name": "Breakfast with Santa",
    "date": "2026-12-12",
-   "venue": "Heart of Dixie Harley-Davidson",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/bikes-claus/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Birmingham Ugly Sweater Crawl: 9th Annual",
-   "date": "2026-12-12",
-   "venue": "The Lumbar",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/birmingham-ugly-sweater-crawl-9th-annual/",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/breakfast-with-santa-3/",
    "source": "Bham Now"
   },
   {
@@ -2820,12 +1892,20 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Candy WonderLand Christmas Trade Show",
+   "name": "Breakfast with Santa at Hotel Wildemont",
    "date": "2026-12-12",
    "venue": "",
    "town": "",
-   "url": "https://bhamnow.com/bhamn-event/candy-wonderland-christmas-trade-show/",
+   "url": "https://bhamnow.com/bhamn-event/breakfast-with-santa-at-hotel-wildemont/",
    "source": "Bham Now"
+  },
+  {
+   "name": "Breakfast with Santa at Hotel Wildemont",
+   "date": "2026-12-12",
+   "venue": "Habitat Feed & Social at Hotel Wildemont",
+   "town": "Mountain Brook",
+   "url": "https://birminghammomcollective.com/event/breakfast-with-santa-at-hotel-wildemont/2026-12-12/",
+   "source": "Birmingham Mom Collective"
   },
   {
    "name": "The Candy WonderLand Christmas Trade Show",
@@ -2836,28 +1916,12 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Catch the Rising Stars: Home for the Holidays",
-   "date": "2026-12-12",
-   "venue": "Birmingham, AL",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/catch-the-rising-stars-home-for-the-holidays/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Christmas at the Falls",
    "date": "2026-12-12",
    "venue": "Noccalula Falls Park and Campground",
    "town": "Gadsden",
    "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-12/",
    "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Christmas Belles",
-   "date": "2026-12-12",
-   "venue": "Hueytown Community Theatre",
-   "town": "Hueytown",
-   "url": "https://bhamnow.com/bhamn-event/christmas-belles-3/",
-   "source": "Bham Now"
   },
   {
    "name": "CityHIIT",
@@ -2884,30 +1948,6 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "The Dinner Detective Murder Mystery Dinner Show",
-   "date": "2026-12-12",
-   "venue": "Marriott Birmingham",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/the-dinner-detective-murder-mystery-dinner-show-8/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
-   "date": "2026-12-12",
-   "venue": "Leeds Arts Council",
-   "town": "Leeds",
-   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Gift for Good Holiday Market",
-   "date": "2026-12-12",
-   "venue": "Birmingham, AL, Protective Stadium",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/gift-for-good-holiday-market/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Gift for Good Holiday Market",
    "date": "2026-12-12",
    "venue": "Protective Stadium",
@@ -2932,22 +1972,6 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "It’s a Wonderful Life: Live!",
-   "date": "2026-12-12",
-   "venue": "Terrific New Theatre",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/its-a-wonderful-life-live/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
-   "date": "2026-12-12",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Lego Club at Chelsea Public Library",
    "date": "2026-12-12",
    "venue": "Chelsea Public Library",
@@ -2962,22 +1986,6 @@
    "town": "Birmingham",
    "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-12/",
    "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Magic City Big Band Christmas Show",
-   "date": "2026-12-12",
-   "venue": "Aloft Birmingham Soho Square",
-   "town": "Homewood",
-   "url": "https://bhamnow.com/bhamn-event/magic-city-big-band-christmas-show/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Magic City Krampuslauf 2026",
-   "date": "2026-12-12",
-   "venue": "Cahaba Brewing Co.",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/magic-city-krampuslauf-2026/",
-   "source": "Bham Now"
   },
   {
    "name": "Magic of Lights",
@@ -3012,22 +2020,6 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "NEON NORTH POLE CHRISTMAS PARADE",
-   "date": "2026-12-12",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/neon-north-pole-christmas-parade/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Northside Holiday Gift Giveaway with Asher Church",
-   "date": "2026-12-12",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/northside-holiday-gift-giveaway-with-asher-church/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Pickleball Clinics",
    "date": "2026-12-12",
    "venue": "",
@@ -3060,14 +2052,6 @@
    "source": "Birmingham Mom Collective"
   },
   {
-   "name": "Renata The Band Hits The Roof!",
-   "date": "2026-12-12",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
    "date": "2026-12-12",
    "venue": "Vulcan Park and Museum",
@@ -3076,28 +2060,12 @@
    "source": "Bham Now"
   },
   {
-   "name": "The Shark Is Broken",
+   "name": "Santa Brunch at Ironwood",
    "date": "2026-12-12",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "SOLD OUT | National Lampoon’s Christmas Vacation – Holiday Film Series",
-   "date": "2026-12-12",
-   "venue": "Alabama Theatre",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/national-lampoons-christmas-vacation-holiday-film-series-4/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Steve Riley & the Mamou Playboys",
-   "date": "2026-12-12",
-   "venue": "True Story Brewing Company",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/steve-riley-the-mamou-playboys/",
-   "source": "Bham Now"
+   "venue": "Ironwood Kitchen & Cocktails",
+   "town": "Homewood",
+   "url": "https://birminghammomcollective.com/event/santa-brunch-at-ironwood/2026-12-12/",
+   "source": "Birmingham Mom Collective"
   },
   {
    "name": "Story Time at the Birmingham Zoo",
@@ -3106,22 +2074,6 @@
    "town": "Birmingham",
    "url": "https://birminghammomcollective.com/event/story-time-at-the-birmingham-zoo/2026-12-12/",
    "source": "Birmingham Mom Collective"
-  },
-  {
-   "name": "Sunset Sessions",
-   "date": "2026-12-12",
-   "venue": "Tin Roof Birmingham",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/sunset-sessions/2026-12-12/",
-   "source": "Bham Now"
-  },
-  {
-   "name": "Sunset Sessions!",
-   "date": "2026-12-12",
-   "venue": "Tin Roof",
-   "town": "Birmingham",
-   "url": "https://bhamnow.com/bhamn-event/sunset-sessions-2/2026-12-12/",
-   "source": "Bham Now"
   },
   {
    "name": "Survival of the Slowest Opening Day – Saturday 6/13",
@@ -3148,14 +2100,6 @@
    "source": "Bham Now"
   },
   {
-   "name": "UAB ArtPlay Holiday Family Day",
-   "date": "2026-12-12",
-   "venue": "",
-   "town": "",
-   "url": "https://bhamnow.com/bhamn-event/uab-artplay-holiday-family-day/",
-   "source": "Bham Now"
-  },
-  {
    "name": "Y’all Aboard for a Train Ride!",
    "date": "2026-12-12",
    "venue": "Heart of Dixie Railroad Museum",
@@ -3177,6 +2121,14 @@
    "venue": "Alabama Theatre",
    "town": "Birmingham",
    "url": "https://bhamnow.com/bhamn-event/a-christmas-story-holiday-film-series-2/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
+   "date": "2026-12-13",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-13/",
    "source": "Bham Now"
   },
   {
@@ -3340,6 +2292,30 @@
    "source": "Bham Now"
   },
   {
+   "name": "Santa Brunch at Ironwood",
+   "date": "2026-12-13",
+   "venue": "Ironwood Kitchen & Cocktails",
+   "town": "Homewood",
+   "url": "https://birminghammomcollective.com/event/santa-brunch-at-ironwood/2026-12-13/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Santa Brunch at Ironwood Kitchen & Cocktails",
+   "date": "2026-12-13",
+   "venue": "Valley Hotel",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/santa-brunch-at-ironwood-kitchen-cocktails/2026-12-13/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "The Shark Is Broken",
+   "date": "2026-12-13",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-13/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Story Time at the Birmingham Zoo",
    "date": "2026-12-13",
    "venue": "Birmingham Zoo",
@@ -3404,12 +2380,36 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "Ball Room Dancing",
+   "date": "2026-12-14",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/ball-room-dancing-24/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Breakfast Club at Vestavia Hills Library",
    "date": "2026-12-14",
    "venue": "Vestavia Hills Library in the Forest",
    "town": "Vestavia Hills",
    "url": "https://birminghammomcollective.com/event/breakfast-club-at-vestavia-hills-library/2026-12-14/",
    "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Brick’d Up Step Aerobics",
+   "date": "2026-12-14",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/brickd-up-step-aerobics-97/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Cardio Drumming",
+   "date": "2026-12-14",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/cardio-drumming-30/",
+   "source": "Bham Now"
   },
   {
    "name": "Christmas at the Falls",
@@ -3420,12 +2420,60 @@
    "source": "Birmingham Mom Collective"
   },
   {
+   "name": "Crestwood Tavern’s Annual Christmas Potluck + Food Drive",
+   "date": "2026-12-14",
+   "venue": "Crestwood Tavern",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/crestwood-taverns-annual-christmas-potluck-food-drive/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Cullman Christkindlmarkt",
    "date": "2026-12-14",
    "venue": "Depot Park",
    "town": "Cullman",
    "url": "https://birminghammomcollective.com/event/cullman-christkindlmarkt/2026-12-14/",
    "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
+   "date": "2026-12-14",
+   "venue": "Leeds Arts Council",
+   "town": "Leeds",
+   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-14/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "First Mile Club",
+   "date": "2026-12-14",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/first-mile-club-23/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Fitness Forward",
+   "date": "2026-12-14",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/fitness-forward-22/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "GirlSpring SHE Camp July 2026",
+   "date": "2026-12-14",
+   "venue": "Artplay",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-14/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
+   "date": "2026-12-14",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-14/",
+   "source": "Bham Now"
   },
   {
    "name": "Lights of Noel",
@@ -3452,11 +2500,987 @@
    "source": "Bham Now"
   },
   {
+   "name": "Mondays Are Better with $5 Quesadillas",
+   "date": "2026-12-14",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/mondays-are-better-with-5-quesadillas/2026-12-14/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Northside Neighborhood Pickleball Night",
+   "date": "2026-12-14",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/northside-neighborhood-pickleball-night-41/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Renata The Band Hits The Roof!",
+   "date": "2026-12-14",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-14/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
+   "date": "2026-12-14",
+   "venue": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-14/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "SOLD OUT | National Lampoon’s Christmas Vacation – Holiday Film Series",
+   "date": "2026-12-14",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/national-lampoons-christmas-vacation-holiday-film-series-5/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
+   "date": "2026-12-14",
+   "venue": "McWane Science Center",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-14/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sweethearts Special",
+   "date": "2026-12-14",
+   "venue": "Heart of Dixie Railroad Museum",
+   "town": "Calera",
+   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-14/",
+   "source": "Bham Now"
+  },
+  {
    "name": "Titusville Branch Creative Horizons After-School Reading Club",
    "date": "2026-12-14",
    "venue": "Titusville Library",
    "town": "Birmingham",
    "url": "https://birminghammomcollective.com/event/titusville-branch-creative-horizons-after-school-reading-club/2026-12-14/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Vibe Flow",
+   "date": "2026-12-14",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/vibe-flow-11/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Wrap and Yap Holiday Party",
+   "date": "2026-12-14",
+   "venue": "Trussville Public Library",
+   "town": "Trussville",
+   "url": "https://bhamnow.com/bhamn-event/wrap-and-yap-holiday-party/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Alabama Theatre Holiday Film Series",
+   "date": "2026-12-15",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/alabama-theatre-holiday-film-series/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Beginner Line Dancing",
+   "date": "2026-12-15",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/beginner-line-dancing-24/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Christmas at the Falls",
+   "date": "2026-12-15",
+   "venue": "Noccalula Falls Park and Campground",
+   "town": "Gadsden",
+   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Coed Pickleball Fall League",
+   "date": "2026-12-15",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/coed-pickleball-fall-league-13/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Cullman Christkindlmarkt",
+   "date": "2026-12-15",
+   "venue": "Depot Park",
+   "town": "Cullman",
+   "url": "https://birminghammomcollective.com/event/cullman-christkindlmarkt/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
+   "date": "2026-12-15",
+   "venue": "Leeds Arts Council",
+   "town": "Leeds",
+   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Family Night at Frothy Monkey",
+   "date": "2026-12-15",
+   "venue": "Frothy Monkey Homewood",
+   "town": "Homewood",
+   "url": "https://birminghammomcollective.com/event/family-night-at-frothy-monkey/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Forest Futsal Academy Training Session",
+   "date": "2026-12-15",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/forest-futsal-academy-training-session/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "GirlSpring SHE Camp July 2026",
+   "date": "2026-12-15",
+   "venue": "Artplay",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Group Therapy for Women Navigating Infertility",
+   "date": "2026-12-15",
+   "venue": "Empower Counseling",
+   "town": "Mountain Brook",
+   "url": "https://birminghammomcollective.com/event/group-therapy-for-women-navigating-infertility/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
+   "date": "2026-12-15",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Lights of Noel",
+   "date": "2026-12-15",
+   "venue": "Birmingham Race Course",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Magic City Futbol",
+   "date": "2026-12-15",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/magic-city-futbol-11/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Magic of Lights",
+   "date": "2026-12-15",
+   "venue": "Alabama Adventure & Splash Adventure",
+   "town": "Bessemer",
+   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Painting with Sandy Johnson",
+   "date": "2026-12-15",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/painting-with-sandy-johnson-8/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "PilatesFlow",
+   "date": "2026-12-15",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/pilatesflow-22/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Pop-in-Play at Avondale Regional Branch Library",
+   "date": "2026-12-15",
+   "venue": "Avondale Regional Library",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/pop-in-play-at-avondale-regional-branch-library/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "PrimalFLOW",
+   "date": "2026-12-15",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/primalflow-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
+   "date": "2026-12-15",
+   "venue": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "SOLD OUT | Home Alone – Holiday Film Series",
+   "date": "2026-12-15",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/home-alone-holiday-film-series-3/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Storytime at Columbiana Public Library",
+   "date": "2026-12-15",
+   "venue": "Columbiana Public Library",
+   "town": "Columbiana",
+   "url": "https://birminghammomcollective.com/event/storytime-at-columbiana-public-library/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Storytime at Helena Public Library",
+   "date": "2026-12-15",
+   "venue": "Helena Jane B. Holmes Public Library",
+   "town": "Helena",
+   "url": "https://birminghammomcollective.com/event/storytime-at-helena-public-library/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
+   "date": "2026-12-15",
+   "venue": "McWane Science Center",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sweethearts Special",
+   "date": "2026-12-15",
+   "venue": "Heart of Dixie Railroad Museum",
+   "town": "Calera",
+   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "TENDER TUESDAYS AT THE ROOF!",
+   "date": "2026-12-15",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/tender-tuesdays-at-the-roof/2026-12-15/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Toddler A-Go-Go at Vestavia Hills Library",
+   "date": "2026-12-15",
+   "venue": "Vestavia Hills Library in the Forest",
+   "town": "Vestavia Hills",
+   "url": "https://birminghammomcollective.com/event/toddler-a-go-go-at-vestavia-hills-library-3/2026-12-15/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "AAA Alabama Bringing TSA PreCheck Enrollment Event to Birmingham",
+   "date": "2026-12-16",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/aaa-alabama-bringing-tsa-precheck-enrollment-event-to-birmingham/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Alabama Theatre Holiday Film Series",
+   "date": "2026-12-16",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/alabama-theatre-holiday-film-series/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Bingo & Karaoke Night at The Roof!",
+   "date": "2026-12-16",
+   "venue": "Tin Roof Birmingham",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/bingo-karaoke-night-at-the-roof/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Brick’d Up Step Aerobics",
+   "date": "2026-12-16",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/brickd-up-step-aerobics-98/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Christmas at the Falls",
+   "date": "2026-12-16",
+   "venue": "Noccalula Falls Park and Campground",
+   "town": "Gadsden",
+   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Cullman Christkindlmarkt",
+   "date": "2026-12-16",
+   "venue": "Depot Park",
+   "town": "Cullman",
+   "url": "https://birminghammomcollective.com/event/cullman-christkindlmarkt/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "DanceFLOW",
+   "date": "2026-12-16",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/danceflow-11/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
+   "date": "2026-12-16",
+   "venue": "Leeds Arts Council",
+   "town": "Leeds",
+   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "EPIC Parenting — Free 6-Week Parenting Class (Morning Sessions)",
+   "date": "2026-12-16",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/epic-parenting-free-6-week-parenting-class-morning-sessions/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Gentle Yoga",
+   "date": "2026-12-16",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/gentle-yoga-25/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "GirlSpring SHE Camp July 2026",
+   "date": "2026-12-16",
+   "venue": "Artplay",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Glow Wild at Birmingham Zoo",
+   "date": "2026-12-16",
+   "venue": "Birmingham Zoo",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/glow-wild-at-birmingham-zoo/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
+   "date": "2026-12-16",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Lights of Noel",
+   "date": "2026-12-16",
+   "venue": "Birmingham Race Course",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Magic of Lights",
+   "date": "2026-12-16",
+   "venue": "Alabama Adventure & Splash Adventure",
+   "town": "Bessemer",
+   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Once Upon a Christmas at Woodlawn Library",
+   "date": "2026-12-16",
+   "venue": "Woodlawn Branch Libary",
+   "town": "BIRMINGHAM",
+   "url": "https://birminghammomcollective.com/event/once-upon-a-christmas-at-woodlawn-library/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Promenaders (Square Dancing)",
+   "date": "2026-12-16",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/promenaders-square-dancing-8/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Red Mountain Theatre Holiday Spectacular",
+   "date": "2026-12-16",
+   "venue": "Red Mountain Theatre",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/red-mountain-theatre-holiday-spectacular/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Renata The Band Hits The Roof!",
+   "date": "2026-12-16",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
+   "date": "2026-12-16",
+   "venue": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "The Shark Is Broken",
+   "date": "2026-12-16",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/the-shark-is-broken/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "SOLD OUT | Elf – Holiday Film Series",
+   "date": "2026-12-16",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/elf-holiday-film-series-4/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Story Time at the Birmingham Zoo",
+   "date": "2026-12-16",
+   "venue": "Birmingham Zoo",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/story-time-at-the-birmingham-zoo/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Storytime with Miss Kat at North Shelby Library",
+   "date": "2026-12-16",
+   "venue": "North Shelby Library",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/storytime-with-miss-kat-at-north-shelby-library/2026-12-16/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
+   "date": "2026-12-16",
+   "venue": "McWane Science Center",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sweethearts Special",
+   "date": "2026-12-16",
+   "venue": "Heart of Dixie Railroad Museum",
+   "town": "Calera",
+   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Trans-Siberian Orchestra – The Ghosts of Christmas Eve",
+   "date": "2026-12-16",
+   "venue": "Legacy Arena",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/trans-siberian-orchestra-the-ghosts-of-christmas-eve/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Trivia at BDBC",
+   "date": "2026-12-16",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/trivia-at-bdbc/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Trivia at Birmingham District Brewing Co",
+   "date": "2026-12-16",
+   "venue": "2201 2nd Ave S",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/trivia-at-birmingham-district-brewing-co/2026-12-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Zumba Gold",
+   "date": "2026-12-16",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/zumba-gold-19/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "$3 Red Cup Specials: Weekend Warmup",
+   "date": "2026-12-17",
+   "venue": "Tin Roof Birmingham",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/3-red-cup-specials-weekend-warmup/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Alabama Theatre Holiday Film Series",
+   "date": "2026-12-17",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/alabama-theatre-holiday-film-series/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Baking Class",
+   "date": "2026-12-17",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/baking-class-8/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Christmas at the Falls",
+   "date": "2026-12-17",
+   "venue": "Noccalula Falls Park and Campground",
+   "town": "Gadsden",
+   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Creative Card Making",
+   "date": "2026-12-17",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/creative-card-making-8/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Cullman Christkindlmarkt",
+   "date": "2026-12-17",
+   "venue": "Depot Park",
+   "town": "Cullman",
+   "url": "https://birminghammomcollective.com/event/cullman-christkindlmarkt/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
+   "date": "2026-12-17",
+   "venue": "Leeds Arts Council",
+   "town": "Leeds",
+   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "First quarter 5:43am",
+   "date": "2026-12-17",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/first-quarter-543am/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Forest Futsal Academy Training Session",
+   "date": "2026-12-17",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/forest-futsal-academy-training-session/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "GirlSpring SHE Camp July 2026",
+   "date": "2026-12-17",
+   "venue": "Artplay",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Glow Wild at Birmingham Zoo",
+   "date": "2026-12-17",
+   "venue": "Birmingham Zoo",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/glow-wild-at-birmingham-zoo/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "It’s a Wonderful Life: Live!",
+   "date": "2026-12-17",
+   "venue": "Terrific New Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/its-a-wonderful-life-live/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Karaoke Kickback",
+   "date": "2026-12-17",
+   "venue": "Jazzi’s On 3rd Music Gallery",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/karaoke-kickback/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
+   "date": "2026-12-17",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Lights of Noel",
+   "date": "2026-12-17",
+   "venue": "Birmingham Race Course",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Magic City Futbol",
+   "date": "2026-12-17",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/magic-city-futbol-12/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Magic of Lights",
+   "date": "2026-12-17",
+   "venue": "Alabama Adventure & Splash Adventure",
+   "town": "Bessemer",
+   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Mommies Who Run Run Club",
+   "date": "2026-12-17",
+   "venue": "Veteran’s Park",
+   "town": "Hoover",
+   "url": "https://birminghammomcollective.com/event/mommies-who-run-run-club/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Painting Acrylic Abstracts with Madison Faile",
+   "date": "2026-12-17",
+   "venue": "Forstall Art Center",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/painting-acrylic-abstracts-with-madison-faile-3/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Pickleball Clinics",
+   "date": "2026-12-17",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/pickleball-clinics-2/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Red Mountain Theatre Holiday Spectacular",
+   "date": "2026-12-17",
+   "venue": "Red Mountain Theatre",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/red-mountain-theatre-holiday-spectacular/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Renata The Band Hits The Roof!",
+   "date": "2026-12-17",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/renata-the-band-hits-the-roof/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
+   "date": "2026-12-17",
+   "venue": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "SOLD OUT | The Santa Clause – Holiday Film Series",
+   "date": "2026-12-17",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/the-santa-clause-holiday-film-series-2/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Story Time at the Birmingham Zoo",
+   "date": "2026-12-17",
+   "venue": "Birmingham Zoo",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/story-time-at-the-birmingham-zoo/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Storytime at Helena Public Library",
+   "date": "2026-12-17",
+   "venue": "Helena Jane B. Holmes Public Library",
+   "town": "Helena",
+   "url": "https://birminghammomcollective.com/event/storytime-at-helena-public-library/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
+   "date": "2026-12-17",
+   "venue": "McWane Science Center",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sweet Peas Story Time at Calera Public Library",
+   "date": "2026-12-17",
+   "venue": "Calera Roy Downs Memorial Library",
+   "town": "Calera",
+   "url": "https://birminghammomcollective.com/event/sweet-peas-story-time-at-calera-public-library/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Sweethearts Special",
+   "date": "2026-12-17",
+   "venue": "Heart of Dixie Railroad Museum",
+   "town": "Calera",
+   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-17/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Time for Tales at Avondale Regional Branch Library",
+   "date": "2026-12-17",
+   "venue": "Avondale Regional Library",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/time-for-tales-at-avondale-regional-branch-library/2026-12-17/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "$5 Bags of Groceries at Bid Llama",
+   "date": "2026-12-18",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/5-bags-of-groceries-at-bid-llama/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Alabama Theatre Holiday Film Series",
+   "date": "2026-12-18",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/alabama-theatre-holiday-film-series/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Brick’d Up Step Aerobics",
+   "date": "2026-12-18",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/brickd-up-step-aerobics-99/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Christmas at the Falls",
+   "date": "2026-12-18",
+   "venue": "Noccalula Falls Park and Campground",
+   "town": "Gadsden",
+   "url": "https://birminghammomcollective.com/event/christmas-at-the-falls/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Christmas Mania Night – Parent’s Night Out!",
+   "date": "2026-12-18",
+   "venue": "Pelham Recreation Center – 2020 Pelham Park Boulevard Pelham",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/christmas-mania-night-parents-night-out/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Crocheting",
+   "date": "2026-12-18",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/crocheting-16/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Cullman Christkindlmarkt",
+   "date": "2026-12-18",
+   "venue": "Depot Park",
+   "town": "Cullman",
+   "url": "https://birminghammomcollective.com/event/cullman-christkindlmarkt/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Die Hard – Holiday Film Series",
+   "date": "2026-12-18",
+   "venue": "Alabama Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/die-hard-holiday-film-series-2/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Dirty Rotten Scoundrels at Leeds Arts Council",
+   "date": "2026-12-18",
+   "venue": "Leeds Arts Council",
+   "town": "Leeds",
+   "url": "https://bhamnow.com/bhamn-event/dirty-rotten-scoundrels-at-leeds-arts-council/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Friday Night Pickleball Social",
+   "date": "2026-12-18",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/friday-night-pickleball-social-6/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "GirlSpring SHE Camp July 2026",
+   "date": "2026-12-18",
+   "venue": "Artplay",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/girlspring-she-camp-july-2026/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Glow Wild at Birmingham Zoo",
+   "date": "2026-12-18",
+   "venue": "Birmingham Zoo",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/glow-wild-at-birmingham-zoo/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "It’s a Wonderful Life: Live!",
+   "date": "2026-12-18",
+   "venue": "Terrific New Theatre",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/its-a-wonderful-life-live/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "KIDZ BOP LIVE: The Concert Movie – Birmingham",
+   "date": "2026-12-18",
+   "venue": "",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/kidz-bop-live-the-concert-movie-birmingham/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Lights of Noel",
+   "date": "2026-12-18",
+   "venue": "Birmingham Race Course",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/lights-of-noel/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Magic of Lights",
+   "date": "2026-12-18",
+   "venue": "Alabama Adventure & Splash Adventure",
+   "town": "Bessemer",
+   "url": "https://birminghammomcollective.com/event/magic-of-lights/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Red Mountain Theatre Holiday Spectacular",
+   "date": "2026-12-18",
+   "venue": "Red Mountain Theatre",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/red-mountain-theatre-holiday-spectacular/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Revolutionary Roots: Celebrating Alabama’s Unique History and Natural Beauty",
+   "date": "2026-12-18",
+   "venue": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/revolutionary-roots-celebrating-alabamas-unique-history-and-natural-beauty/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Small Fry Friday at Albert L Scott Library",
+   "date": "2026-12-18",
+   "venue": "Albert L. Scott Library – Alabaster Library",
+   "town": "Alabaster",
+   "url": "https://birminghammomcollective.com/event/small-fry-friday-at-albert-l-scott-library/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Stop the Autoimmune Domino Effect: Intro to Health & Wellness",
+   "date": "2026-12-18",
+   "venue": "University Pickers – Huntsville",
+   "town": "Huntsville",
+   "url": "https://bhamnow.com/bhamn-event/stop-the-autoimmune-domino-effect-intro-to-health-wellness-2/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Story Time at the Birmingham Zoo",
+   "date": "2026-12-18",
+   "venue": "Birmingham Zoo",
+   "town": "Birmingham",
+   "url": "https://birminghammomcollective.com/event/story-time-at-the-birmingham-zoo/2026-12-18/",
+   "source": "Birmingham Mom Collective"
+  },
+  {
+   "name": "Sunset Sessions",
+   "date": "2026-12-18",
+   "venue": "Tin Roof Birmingham",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/sunset-sessions/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sunset Sessions!",
+   "date": "2026-12-18",
+   "venue": "Tin Roof",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/sunset-sessions-2/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Survival of the Slowest Opening Day – Saturday 6/13",
+   "date": "2026-12-18",
+   "venue": "McWane Science Center",
+   "town": "Birmingham",
+   "url": "https://bhamnow.com/bhamn-event/survival-of-the-slowest-opening-day-saturday-6-13/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Sweethearts Special",
+   "date": "2026-12-18",
+   "venue": "Heart of Dixie Railroad Museum",
+   "town": "Calera",
+   "url": "https://bhamnow.com/bhamn-event/sweethearts-special/2026-12-18/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Tai Chi",
+   "date": "2026-12-18",
+   "venue": "Pelham Senior Center – 50 Racquet Club Parkway Pelham AL 351",
+   "town": "",
+   "url": "https://bhamnow.com/bhamn-event/tai-chi-25/",
+   "source": "Bham Now"
+  },
+  {
+   "name": "Teeny Tiny Time at Albert L Scott Library",
+   "date": "2026-12-18",
+   "venue": "Albert L. Scott Library – Alabaster Library",
+   "town": "Alabaster",
+   "url": "https://birminghammomcollective.com/event/teeny-tiny-time-at-albert-l-scott-library/2026-12-18/",
    "source": "Birmingham Mom Collective"
   }
  ]

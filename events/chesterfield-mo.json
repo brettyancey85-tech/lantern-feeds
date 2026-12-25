@@ -1,65 +1,11 @@
 {
  "schema": "lantern-events/v1",
  "region": "chesterfield-mo",
- "generated_at": "2026-12-21T18:23:01Z",
+ "generated_at": "2026-12-25T18:22:59Z",
  "events": [
   {
-   "name": "Belleville Chirstkindlmarkt",
-   "date": "2026-12-21",
-   "venue": "Public Square",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/belleville-chirstkindlmarkt-2",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Belleville Christkindlmarkt",
-   "date": "2026-12-21",
-   "venue": "Belleville Parks and Recreation",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/belleville-christkindlmarkt-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Celebration of Lights in O'Fallon",
-   "date": "2026-12-21",
-   "venue": "Fort Zumwalt Park",
-   "town": "O'Fallon",
-   "url": "https://saintlouis.kidsoutandabout.com/content/celebration-lights-ofallon-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Circus Harmony Spring Class Registration Open Now",
-   "date": "2026-12-21",
-   "venue": "City Museum",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/circus-harmony-spring-class-registration-open-now",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Enchanted Fairy Gardens",
-   "date": "2026-12-21",
-   "venue": "Sophia M. Sachs Butterfly House",
-   "town": "Chesterfield",
-   "url": "https://saintlouis.kidsoutandabout.com/content/enchanted-fairy-gardens-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Garden Glow at Missouri Botanical Garden",
-   "date": "2026-12-21",
-   "venue": "Missouri Botanical Garden",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/garden-glow-missouri-botanical-garden-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Get Out Pass Holiday Sale – Give a Year of Fun at the Best Price of the Year!",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "venue": "",
    "town": "Grand Prairie",
    "url": "https://saintlouis.kidsoutandabout.com/content/get-out-pass-holiday-sale-%E2%80%93-give-year-fun-best-price-year",
@@ -67,17 +13,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Holiday Flower and Train Show",
-   "date": "2026-12-21",
-   "venue": "Missouri Botanical Garden",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/holiday-flower-and-train-show-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Holiday Night Lights Drive-Thru",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "venue": "Rotary Park",
    "town": "Foristell",
    "url": "https://saintlouis.kidsoutandabout.com/content/holiday-night-lights-drive-thru-1",
@@ -85,8 +22,17 @@
    "extraction": "heuristic"
   },
   {
+   "name": "Holiday Play Days",
+   "date": "2026-12-25",
+   "venue": "The Edge",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/holiday-play-days",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "Lebanon's Winter Wonderland",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "venue": "",
    "town": "Lebanon",
    "url": "https://saintlouis.kidsoutandabout.com/content/lebanons-winter-wonderland-0",
@@ -94,8 +40,17 @@
    "extraction": "heuristic"
   },
   {
+   "name": "The North Pole Mystery | A Live Christmas Adventure",
+   "date": "2026-12-25",
+   "venue": "",
+   "town": "Online via Zoom — join from anywhere",
+   "url": "https://saintlouis.kidsoutandabout.com/content/north-pole-mystery-live-christmas-adventure",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
    "name": "NOW ENROLLING Barça Academy Soccer Camps 2027 – Save $70 with FCBSAVE70",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "venue": "",
    "town": "Find a camp near you today!",
    "url": "https://saintlouis.kidsoutandabout.com/content/now-enrolling-bar%C3%A7a-academy-soccer-camps-2027-%E2%80%93-save-70-fcbsave70",
@@ -103,53 +58,8 @@
    "extraction": "heuristic"
   },
   {
-   "name": "THE NUTCRACKER by SAINT LOUIS BALLET",
-   "date": "2026-12-21",
-   "venue": "Blanche M. Touhill Performing Arts Center",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/nutcracker-saint-louis-ballet",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Enchanted Playroom",
-   "date": "2026-12-21",
-   "venue": "Enchanted Playroom",
-   "town": "O'Fallon",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-enchanted-playroom",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Your Village",
-   "date": "2026-12-21",
-   "venue": "Your Village STL: Jennifer Tietjen",
-   "town": "Chesterfield",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-your-village",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "THE POLAR EXPRESS™ Train Ride at Union Station",
-   "date": "2026-12-21",
-   "venue": "St. Louis Union Station",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/polar-express%E2%84%A2-train-ride-union-station-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Santa's House in Belleville",
-   "date": "2026-12-21",
-   "venue": "Public Square",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/santas-house-belleville-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Santa’s Magical Kingdom",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "venue": "Jellystone Park™ St. Louis Eureka",
    "town": "Eureka",
    "url": "https://saintlouis.kidsoutandabout.com/content/santa%E2%80%99s-magical-kingdom",
@@ -158,7 +68,7 @@
   },
   {
    "name": "Santa's Stories: a Letter from Santa Every Month - Santamailer.com",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "venue": "",
    "town": "Online Only",
    "url": "https://saintlouis.kidsoutandabout.com/content/santas-stories-letter-santa-every-month-santamailercom",
@@ -166,305 +76,17 @@
    "extraction": "heuristic"
   },
   {
-   "name": "Santa's Workshop at West County Center",
-   "date": "2026-12-21",
-   "venue": "West County Center",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/santas-workshop-west-county-center",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
    "name": "Shrine of Our Lady of the Snows Annual Way of Lights",
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "venue": "National Shrine of Our Lady of the Snows",
    "town": "Belleville",
    "url": "https://saintlouis.kidsoutandabout.com/content/shrine-our-lady-snows-annual-way-lights-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "St. Louis Pizza Passport",
-   "date": "2026-12-21",
-   "venue": "",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/st-louis-pizza-passport",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Weirdly Wonderful Holidays at City Museum",
-   "date": "2026-12-21",
-   "venue": "",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/weirdly-wonderful-holidays-city-museum-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Wild Lights presented by Commerce Bank",
-   "date": "2026-12-21",
-   "venue": "Saint Louis Zoo",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/wild-lights-presented-commerce-bank-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "WonderLight's Christmas in St. Louis",
-   "date": "2026-12-21",
-   "venue": "",
-   "town": "Illinois",
-   "url": "https://saintlouis.kidsoutandabout.com/content/wonderlights-christmas-st-louis-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Belleville Chirstkindlmarkt",
-   "date": "2026-12-22",
-   "venue": "Public Square",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/belleville-chirstkindlmarkt-2",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Belleville Christkindlmarkt",
-   "date": "2026-12-22",
-   "venue": "Belleville Parks and Recreation",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/belleville-christkindlmarkt-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Celebration of Lights in O'Fallon",
-   "date": "2026-12-22",
-   "venue": "Fort Zumwalt Park",
-   "town": "O'Fallon",
-   "url": "https://saintlouis.kidsoutandabout.com/content/celebration-lights-ofallon-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Circus Harmony Spring Class Registration Open Now",
-   "date": "2026-12-22",
-   "venue": "City Museum",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/circus-harmony-spring-class-registration-open-now",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Enchanted Fairy Gardens",
-   "date": "2026-12-22",
-   "venue": "Sophia M. Sachs Butterfly House",
-   "town": "Chesterfield",
-   "url": "https://saintlouis.kidsoutandabout.com/content/enchanted-fairy-gardens-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Garden Glow at Missouri Botanical Garden",
-   "date": "2026-12-22",
-   "venue": "Missouri Botanical Garden",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/garden-glow-missouri-botanical-garden-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Get Out Pass Holiday Sale – Give a Year of Fun at the Best Price of the Year!",
-   "date": "2026-12-22",
-   "venue": "",
-   "town": "Grand Prairie",
-   "url": "https://saintlouis.kidsoutandabout.com/content/get-out-pass-holiday-sale-%E2%80%93-give-year-fun-best-price-year",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Holiday Flower and Train Show",
-   "date": "2026-12-22",
-   "venue": "Missouri Botanical Garden",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/holiday-flower-and-train-show-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Holiday Night Lights Drive-Thru",
-   "date": "2026-12-22",
-   "venue": "Rotary Park",
-   "town": "Foristell",
-   "url": "https://saintlouis.kidsoutandabout.com/content/holiday-night-lights-drive-thru-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Lebanon's Winter Wonderland",
-   "date": "2026-12-22",
-   "venue": "",
-   "town": "Lebanon",
-   "url": "https://saintlouis.kidsoutandabout.com/content/lebanons-winter-wonderland-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "NOW ENROLLING Barça Academy Soccer Camps 2027 – Save $70 with FCBSAVE70",
-   "date": "2026-12-22",
-   "venue": "",
-   "town": "Find a camp near you today!",
-   "url": "https://saintlouis.kidsoutandabout.com/content/now-enrolling-bar%C3%A7a-academy-soccer-camps-2027-%E2%80%93-save-70-fcbsave70",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "THE NUTCRACKER by SAINT LOUIS BALLET",
-   "date": "2026-12-22",
-   "venue": "Blanche M. Touhill Performing Arts Center",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/nutcracker-saint-louis-ballet",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Enchanted Playroom",
-   "date": "2026-12-22",
-   "venue": "Enchanted Playroom",
-   "town": "O'Fallon",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-enchanted-playroom",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Play at Your Village",
-   "date": "2026-12-22",
-   "venue": "Your Village STL: Jennifer Tietjen",
-   "town": "Chesterfield",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-play-your-village",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "THE POLAR EXPRESS™ Train Ride at Union Station",
-   "date": "2026-12-22",
-   "venue": "St. Louis Union Station",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/polar-express%E2%84%A2-train-ride-union-station-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Saint Louis Ballet's The Nutcracker",
-   "date": "2026-12-22",
-   "venue": "Blanche M. Touhill Performing Arts Center",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/saint-louis-ballets-nutcracker-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Santa's House in Belleville",
-   "date": "2026-12-22",
-   "venue": "Public Square",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/santas-house-belleville-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Santa’s Magical Kingdom",
-   "date": "2026-12-22",
-   "venue": "Jellystone Park™ St. Louis Eureka",
-   "town": "Eureka",
-   "url": "https://saintlouis.kidsoutandabout.com/content/santa%E2%80%99s-magical-kingdom",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Santa's Stories: a Letter from Santa Every Month - Santamailer.com",
-   "date": "2026-12-22",
-   "venue": "",
-   "town": "Online Only",
-   "url": "https://saintlouis.kidsoutandabout.com/content/santas-stories-letter-santa-every-month-santamailercom",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Santa's Workshop at West County Center",
-   "date": "2026-12-22",
-   "venue": "West County Center",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/santas-workshop-west-county-center",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Shrine of Our Lady of the Snows Annual Way of Lights",
-   "date": "2026-12-22",
-   "venue": "National Shrine of Our Lady of the Snows",
-   "town": "Belleville",
-   "url": "https://saintlouis.kidsoutandabout.com/content/shrine-our-lady-snows-annual-way-lights-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "St. Louis Pizza Passport",
-   "date": "2026-12-22",
-   "venue": "",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/st-louis-pizza-passport",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Storytelling: December",
-   "date": "2026-12-22",
-   "venue": "Missouri History Museum",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/storytelling-december",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Weirdly Wonderful Holidays at City Museum",
-   "date": "2026-12-22",
-   "venue": "",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/weirdly-wonderful-holidays-city-museum-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Wild Lights presented by Commerce Bank",
-   "date": "2026-12-22",
-   "venue": "Saint Louis Zoo",
-   "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/wild-lights-presented-commerce-bank-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "WonderLight's Christmas in St. Louis",
-   "date": "2026-12-22",
-   "venue": "",
-   "town": "Illinois",
-   "url": "https://saintlouis.kidsoutandabout.com/content/wonderlights-christmas-st-louis-0",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Open Gym - Come play at Miss Kelly's Gym!",
-   "date": "2026-12-23",
-   "venue": "",
-   "town": "Miss Kelly's Gym - Creve Coeur and Cottl",
-   "url": "https://saintlouis.kidsoutandabout.com/content/open-gym-come-play-miss-kellys-gym",
    "source": "Kids Out and About STL",
    "extraction": "heuristic"
   },
   {
    "name": "SNOWMAN LANE Drive Thru",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "venue": "Snowman Lane",
    "town": "Farmington",
    "url": "https://saintlouis.kidsoutandabout.com/content/snowman-lane-drive-thru-1",
@@ -472,29 +94,119 @@
    "extraction": "heuristic"
   },
   {
-   "name": "St. Charles Christmas Traditions®",
-   "date": "2026-12-24",
+   "name": "St. Louis Pizza Passport",
+   "date": "2026-12-25",
    "venue": "",
-   "town": "St. Charles",
-   "url": "https://saintlouis.kidsoutandabout.com/content/st-charles-christmas-traditions%C2%AE-1",
-   "source": "Kids Out and About STL",
-   "extraction": "heuristic"
-  },
-  {
-   "name": "Winterfest at Kiener Plaza",
-   "date": "2026-12-24",
-   "venue": "Gateway Arch National Park",
    "town": "St. Louis",
-   "url": "https://saintlouis.kidsoutandabout.com/content/winterfest-kiener-plaza-0",
+   "url": "https://saintlouis.kidsoutandabout.com/content/st-louis-pizza-passport",
    "source": "Kids Out and About STL",
    "extraction": "heuristic"
   },
   {
-   "name": "Owl Prowl",
-   "date": "2027-01-01",
-   "venue": "World Bird Sanctuary",
-   "town": "Valley Park",
-   "url": "https://saintlouis.kidsoutandabout.com/content/owl-prowl-41",
+   "name": "WonderLight's Christmas in St. Louis",
+   "date": "2026-12-25",
+   "venue": "",
+   "town": "Illinois",
+   "url": "https://saintlouis.kidsoutandabout.com/content/wonderlights-christmas-st-louis-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Get Out Pass Holiday Sale – Give a Year of Fun at the Best Price of the Year!",
+   "date": "2026-12-26",
+   "venue": "",
+   "town": "Grand Prairie",
+   "url": "https://saintlouis.kidsoutandabout.com/content/get-out-pass-holiday-sale-%E2%80%93-give-year-fun-best-price-year",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Holiday Night Lights Drive-Thru",
+   "date": "2026-12-26",
+   "venue": "Rotary Park",
+   "town": "Foristell",
+   "url": "https://saintlouis.kidsoutandabout.com/content/holiday-night-lights-drive-thru-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Holiday Play Days",
+   "date": "2026-12-26",
+   "venue": "The Edge",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/holiday-play-days",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Lebanon's Winter Wonderland",
+   "date": "2026-12-26",
+   "venue": "",
+   "town": "Lebanon",
+   "url": "https://saintlouis.kidsoutandabout.com/content/lebanons-winter-wonderland-0",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "NOW ENROLLING Barça Academy Soccer Camps 2027 – Save $70 with FCBSAVE70",
+   "date": "2026-12-26",
+   "venue": "",
+   "town": "Find a camp near you today!",
+   "url": "https://saintlouis.kidsoutandabout.com/content/now-enrolling-bar%C3%A7a-academy-soccer-camps-2027-%E2%80%93-save-70-fcbsave70",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Santa’s Magical Kingdom",
+   "date": "2026-12-26",
+   "venue": "Jellystone Park™ St. Louis Eureka",
+   "town": "Eureka",
+   "url": "https://saintlouis.kidsoutandabout.com/content/santa%E2%80%99s-magical-kingdom",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Santa's Stories: a Letter from Santa Every Month - Santamailer.com",
+   "date": "2026-12-26",
+   "venue": "",
+   "town": "Online Only",
+   "url": "https://saintlouis.kidsoutandabout.com/content/santas-stories-letter-santa-every-month-santamailercom",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "Shrine of Our Lady of the Snows Annual Way of Lights",
+   "date": "2026-12-26",
+   "venue": "National Shrine of Our Lady of the Snows",
+   "town": "Belleville",
+   "url": "https://saintlouis.kidsoutandabout.com/content/shrine-our-lady-snows-annual-way-lights-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "SNOWMAN LANE Drive Thru",
+   "date": "2026-12-26",
+   "venue": "Snowman Lane",
+   "town": "Farmington",
+   "url": "https://saintlouis.kidsoutandabout.com/content/snowman-lane-drive-thru-1",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "St. Louis Pizza Passport",
+   "date": "2026-12-26",
+   "venue": "",
+   "town": "St. Louis",
+   "url": "https://saintlouis.kidsoutandabout.com/content/st-louis-pizza-passport",
+   "source": "Kids Out and About STL",
+   "extraction": "heuristic"
+  },
+  {
+   "name": "WonderLight's Christmas in St. Louis",
+   "date": "2026-12-26",
+   "venue": "",
+   "town": "Illinois",
+   "url": "https://saintlouis.kidsoutandabout.com/content/wonderlights-christmas-st-louis-0",
    "source": "Kids Out and About STL",
    "extraction": "heuristic"
   }
